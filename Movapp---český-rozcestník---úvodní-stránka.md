@@ -19,6 +19,10 @@
 
 * [Unofficial Duolingo Stories](https://carex.uber.space/stories/index.html?lang=uk&lang_base=en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
 
+* [OkyDoky](https://www.okydoky.app/czech/ukrainian/) - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se ukrajinština učí z češtiny
+
+* [50languages](https://www.50languages.com/phrasebook/cs/uk/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde ukrajinštinu můžete učit i z češtiny, všechny audionahrávky si můžete stáhnout [sada česko-ukrajinských nahrávek](https://www.invatalimbi.com/book2/CS/CSUK/CSUK-all.zip) (tou začněte), [sada pouze ukrajinských nahrávek](https://www.50languages.com/_1language/UKUK.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
+
 
 ## Učebnice a slovníky
 
