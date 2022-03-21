@@ -30,6 +30,7 @@
 
 * [1000 ukrajinských slovíček](https://www.palmknihy.cz/ekniha/1000-ukrajinskych-slovicek-169450) - PDF za 1,-, lze použít k učení ukrajinštiny, ale (omezeně) i k učení češtiny
 * [Ukrajinsko-český / česko-ukrajinský kapesní slovník](https://www.palmknihy.cz/ekniha/ukrajinsko-cesky-cesko-ukrajinsky-kapesni-slovnik-152845) - PDF zdarma, cca 20 000 hesel
+* [Mluvnice současné ukrajinštiny](https://kramerius.lib.cas.cz/view/uuid:9401669b-92a9-4098-b977-4629c18a3424?page=uuid:cb9f9fb4-5873-4c61-808c-3edeff3cf893)
 
 ### V jiných jazycích
 * [Sada oscanovaných učebnic ukrajinštiny v angličtině a španělštině](https://drive.google.com/drive/folders/1vAYycp5Vg3l1isUKf8MLkUhLr4v8fv-f)
@@ -37,6 +38,10 @@
 ### Tištěné učebnice a slovníky
 
 * [Slovníky Lingea](https://www.lingea.cz/shop/jazyky/ukrajin%C5%A1tina)
+
+### Další tištěné materiály
+
+* [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
 
 
 ## Knihy v Ukrajinštině
@@ -50,6 +55,10 @@
 
 ### Články o začátcích s ukrajinštinou
 * [Ukrajinština – kde studovat na internetu](https://www.jazykovy-koutek.cz/?p=13836) - Lucie Gramelová
+
+## Podcasty
+
+* XXX
 
 ## Videa, Filmy
 
