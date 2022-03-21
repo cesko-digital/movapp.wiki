@@ -1,4 +1,4 @@
-
+**Zdroje a návody pro učení ukrajinštiny**
 
 ## Online nástroje
 
@@ -11,8 +11,15 @@
 * [Online překladač Lindat](https://lindat.cz/translation/)
 * [Online překladač Google Translator](https://translate.google.com/?sl=uk&tl=cs&op=translate)
 
-## Učebnice
+## Učebnice a slovníky
 
+### Učebnice zdarma
+
+* [1000 ukrajinských slovíček](https://www.palmknihy.cz/ekniha/1000-ukrajinskych-slovicek-169450) - PDF za 1,-, lze použít k učení ukrajinštiny, ale (omezeně) i k učení češtiny
+* [Ukrajinsko-český / česko-ukrajinský kapesní slovník](https://www.palmknihy.cz/ekniha/ukrajinsko-cesky-cesko-ukrajinsky-kapesni-slovnik-152845) - PDF zdarma, cca 20 000 hesel
+
+
+### V jiných jazycích
 * [Sada oscanovaných učebnic ukrajinštiny v angličtině a španělštině](https://drive.google.com/drive/folders/1vAYycp5Vg3l1isUKf8MLkUhLr4v8fv-f)
 
 
@@ -22,4 +29,15 @@
 
 ## Další webové rozcestníky a portály
 
-[Knihovny Ukrajině](https://ukrajina.knihovny.cz/) - obsahuje např. odkazy na pohádky v ukrajinštině jak psané, tak videa
+* [Knihovny Ukrajině](https://ukrajina.knihovny.cz/) - obsahuje např. odkazy na pohádky v ukrajinštině jak psané, tak videa
+
+
+## Filmy
+
+* Netflix - TODO napsat návod na zapnutí ukrajinštiny v Netflixu
+
+
+## Skupiny studentů ukrajinštiny
+
+* [Learning Ukrainian with Ukrainians](https://www.facebook.com/groups/232688010253640/) - skupina na Facebooku 2 000 členů
+* [Ukrainian Learners Group](https://www.facebook.com/groups/ukrainianlearners/) - skupina na Facebooku 4 000 členů
