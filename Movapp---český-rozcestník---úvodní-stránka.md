@@ -17,6 +17,7 @@
 * [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; krátký, obsahuje jen velmi základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze.
 * [Mondly](https://cs.mondly.com/) - aplikace je placené, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiky, pouze učení sady frází a dialogových situací
 
+* [Unofficial Duolingo Stories](https://carex.uber.space/stories/index.html?lang=uk&lang_base=en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
 
 
 ## Učebnice a slovníky
@@ -46,7 +47,9 @@
 ### Články o začátcích s ukrajinštinou
 * [Ukrajinština – kde studovat na internetu](https://www.jazykovy-koutek.cz/?p=13836) - Lucie Gramelová
 
-## Filmy
+## Videa, Filmy
+
+* [Easy Ukrainian](https://www.youtube.com/playlist?list=PLA5UIoabheFOyyhFDdsuLUqizG6juvHls) - sada učebních video rozhovorů s Ukrajinci - TODO napsat návod, jak nejlépe používat
 
 * Netflix - TODO napsat návod na zapnutí ukrajinštiny v Netflixu
 
