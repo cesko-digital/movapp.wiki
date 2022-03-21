@@ -42,6 +42,7 @@
 ### Další tištěné materiály
 
 * [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
+* [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro dětský smíšený kolektiv
 
 
 ## Elektronické knihy v Ukrajinštině
