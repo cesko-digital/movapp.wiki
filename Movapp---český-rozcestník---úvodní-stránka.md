@@ -58,7 +58,8 @@
 
 ## Podcasty
 
-* XXX
+* [Audioslovník](https://www.mujrozhlas.cz/audioslovnik-audioslovnik) - pořad Českého rozhlasu se základním frázemi v češtině a ukrajinštině
+* [Новини для українців у Чехії](https://www.mujrozhlas.cz/novini-dlya-ukrainciv-u-chekhii) - pořad Českého rozhlasu pro Ukrajince pobývající v České republice, obsahuje sice rychlou a složitou ukrajinštinu, ale mluví o tématech, které dobře známe (v jednom díle například vysvětlují, jaké lístky na dopravy v ČR existují, kde se prodávají a kolik stojí, v dalším jak fungují naše školy apod.), pokud si navíc zpomalíte rychlost přehrávání (cca na 70-80%), brzy dokážete ledacos odchytnout, při pravidelnějším poslouchání se budou vaše schopnosti zlepšovat.
 
 ## Videa, Filmy
 
