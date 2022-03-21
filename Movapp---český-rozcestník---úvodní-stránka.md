@@ -9,7 +9,14 @@
 ### Online překladače
 
 * [Online překladač Lindat](https://lindat.cz/translation/)
+* [Online překladač Lingea](https://prekladac.lingea.cz/)
 * [Online překladač Google Translator](https://translate.google.com/?sl=uk&tl=cs&op=translate)
+
+### Aplikace použitelné k učení ukrajinštiny
+
+* 
+
+
 
 ## Učebnice a slovníky
 
@@ -18,14 +25,18 @@
 * [1000 ukrajinských slovíček](https://www.palmknihy.cz/ekniha/1000-ukrajinskych-slovicek-169450) - PDF za 1,-, lze použít k učení ukrajinštiny, ale (omezeně) i k učení češtiny
 * [Ukrajinsko-český / česko-ukrajinský kapesní slovník](https://www.palmknihy.cz/ekniha/ukrajinsko-cesky-cesko-ukrajinsky-kapesni-slovnik-152845) - PDF zdarma, cca 20 000 hesel
 
-
 ### V jiných jazycích
 * [Sada oscanovaných učebnic ukrajinštiny v angličtině a španělštině](https://drive.google.com/drive/folders/1vAYycp5Vg3l1isUKf8MLkUhLr4v8fv-f)
+
+### Tištěné učebnice a slovníky
+
+* [Slovníky Lingea](https://www.lingea.cz/shop/jazyky/ukrajin%C5%A1tina)
 
 
 ## Knihy v Ukrajinštině
 
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
+* [Světová literatura v ukrajinštině ke stažení](https://www.ukrlib.com.ua/world/)
 
 ## Další webové rozcestníky a portály
 
