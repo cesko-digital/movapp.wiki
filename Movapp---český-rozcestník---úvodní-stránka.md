@@ -44,10 +44,13 @@
 * [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
 
 
-## Knihy v Ukrajinštině
+## Elektronické knihy v Ukrajinštině
 
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 * [Světová literatura v ukrajinštině ke stažení](https://www.ukrlib.com.ua/world/)
+
+### Pohádky
+* [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
 
 ## Další webové rozcestníky a portály
 
