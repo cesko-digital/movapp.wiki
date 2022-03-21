@@ -43,6 +43,8 @@
 
 * [Knihovny Ukrajině](https://ukrajina.knihovny.cz/) - obsahuje např. odkazy na pohádky v ukrajinštině jak psané, tak videa
 
+### Články o začátcích s ukrajinštinou
+* [Ukrajinština – kde studovat na internetu](https://www.jazykovy-koutek.cz/?p=13836) - Lucie Gramelová
 
 ## Filmy
 
