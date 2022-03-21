@@ -51,10 +51,14 @@
 
 * [Easy Ukrainian](https://www.youtube.com/playlist?list=PLA5UIoabheFOyyhFDdsuLUqizG6juvHls) - sada učebních video rozhovorů s Ukrajinci - TODO napsat návod, jak nejlépe používat
 
-* Netflix - TODO napsat návod na zapnutí ukrajinštiny v Netflixu
+* [Netflix](https://www.netflix.com/) - TODO napsat návod na zapnutí ukrajinštiny v Netflixu
 
 
 ## Skupiny studentů ukrajinštiny
 
 * [Learning Ukrainian with Ukrainians](https://www.facebook.com/groups/232688010253640/) - skupina na Facebooku 2 000 členů
 * [Ukrainian Learners Group](https://www.facebook.com/groups/ukrainianlearners/) - skupina na Facebooku 4 000 členů
+
+### Aplikace pro spojování studentů
+
+* [Tandem.net](https://www.tandem.net/) - webová stránka i aplikace, má placený účet, ale vystačíte si s tarifem zdarma. Vytvoříte v ní váš profil, zadáte, jaké jazyky umíte (češtinu, případně váš druhý jazyk) a jaké jazyky se chcete učit (ukrajinštinu). Tandem vám v okolí vyhledá studenty, kteří mají jazyky nastavené naopak (umí ukrajinsky a chtějí se učit češtinu), propojíte se, přes aplikaci si můžete psát nebo volat. Říká se tomu _jazyková výměna_, vzájemně si pomáháte s tréninkem jazyka. Pamatujte, že na druhé straně není učitel, ale student jako vy.
