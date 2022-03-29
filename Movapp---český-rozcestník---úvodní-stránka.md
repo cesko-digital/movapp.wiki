@@ -12,6 +12,14 @@
 * [Online překladač Lingea](https://prekladac.lingea.cz/)
 * [Online překladač Google Translator](https://translate.google.com/?sl=uk&tl=cs&op=translate)
 
+### Přepis abecedy (transliterace)
+
+Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podobu textu zapsaného v abecedě, které nerozumíte (např. Ukrajinec, který nezná českou abecedu, neumí správně přečíst *Václavské náměstí*, postačí když mu k tomu připíšete *Вацлавске намнєсті*, což je transliterace do ukrajinské abecedu a tu už přečte)
+
+
+* [Přepis české abecedy do ukrajinské a naopak](https://ua-translit.cz/) 
+
+
 ### Aplikace použitelné k učení ukrajinštiny
 
 * [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; krátký, obsahuje jen velmi základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze.
@@ -52,8 +60,12 @@
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 * [Světová literatura v ukrajinštině ke stažení](https://www.ukrlib.com.ua/world/)
 
+
+## Pro děti
+
 ### Pohádky
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
+
 
 ## Další webové rozcestníky a portály
 
