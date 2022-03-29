@@ -1,1 +1,5 @@
 Od března 2022 je možné sledovat řadu filmů na Netflixu v ukrajinštině. Buď s ukrajinskými titulky nebo s ukrajinským dabingem, případně s obojím. Ukážeme vám, jak váš účet Netflixu nastavit, aby ukrajinštinu zobrazoval.
+
+![netflix-1](https://user-images.githubusercontent.com/59498/160724606-be54582e-e654-41ed-a609-ebca518a538d.png)
+![netflix-2](https://user-images.githubusercontent.com/59498/160724610-23857f78-d811-402f-94dd-7edd21ad996c.png)
+![netflix-3](https://user-images.githubusercontent.com/59498/160724613-e594da6f-8581-4a2f-a2f4-30150807f01e.png)
