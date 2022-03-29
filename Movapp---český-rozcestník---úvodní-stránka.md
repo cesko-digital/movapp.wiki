@@ -14,7 +14,7 @@
 
 ### Přepis abecedy (transliterace)
 
-Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podobu textu zapsaného v abecedě, které nerozumíte (např. Ukrajinec, který nezná českou abecedu, neumí správně přečíst *Václavské náměstí*, postačí když mu k tomu připíšete *Вацлавске намнєсті*, což je transliterace do ukrajinské abecedu a tu už přečte)
+Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podobu textu zapsaného v abecedě, které nerozumíte (např. Ukrajinec, který nezná českou abecedu, neumí správně přečíst *Václavské náměstí*, postačí když mu k tomu připíšete *Вацлавске намнєсті*, což je transliterace do ukrajinské abecedy, a to už přečte)
 
 
 * [Přepis české abecedy do ukrajinské a naopak](https://ua-translit.cz/) 
