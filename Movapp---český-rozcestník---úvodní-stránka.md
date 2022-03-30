@@ -34,7 +34,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [50languages](https://www.50languages.com/phrasebook/cs/uk/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde ukrajinštinu můžete učit i z češtiny, všechny audionahrávky si můžete stáhnout [sada česko-ukrajinských nahrávek](https://www.invatalimbi.com/book2/CS/CSUK/CSUK-all.zip) (tou začněte), [sada pouze ukrajinských nahrávek](https://www.50languages.com/_1language/UKUK.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
 
 #### Procvičování abecedy
-* [Učíme se abecedu](https://ucimeseabecedu.cz/) - online hra pexeso pro výuku české a ukrajinské abecedy
+* [Učíme se abecedu](https://ucimeseabecedu.cz/) - online hra pexeso pro výuku české a ukrajinské abecedy ([zdrojový kód aplikace](https://github.com/maxiorel/ucimeseabecedu))
 
 
 ## Učebnice a slovníky
