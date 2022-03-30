@@ -59,7 +59,6 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ## Elektronické knihy v Ukrajinštině
 
-* [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 * [Světová literatura v ukrajinštině ke stažení](https://www.ukrlib.com.ua/world/)
 
 
@@ -76,7 +75,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
-
+* [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 
 ## Další webové rozcestníky a portály
 
