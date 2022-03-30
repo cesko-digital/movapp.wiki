@@ -85,6 +85,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Další materiály pro děti
 
+* [Ukrajinští kamarádi](https://www.zaedno.org/casopis/2022/kamaradi-1-2022) - dvoujazyčný časopis a audio pohádky v ukrajinštině
 * [výukové materiály](https://www.ucitelnice.cz/blog/ukrajinske-materialy) - sady karet, skládačky (čísla, zvířata, abeceda, základní slova...)
 * [Nauč se ukrajinská slovíčka](https://decko.ceskatelevize.cz/video/e222254000810006) - video od ČT Déčko
 * [Ve školce](https://obchod.portal.cz/knihy/plisty/ukrajina_ve_skolce.pdf) - komunikační karty do mateřských školek vytvořila [Kateřina Konvalinová](https://www.konvalinova.com/ke-stazeni/rezim-dne-v-ms-cesko-ukrajinsky/)
