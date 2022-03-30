@@ -15,3 +15,13 @@ Zobrazí se vám nastavení jazyků. Nahoře vidíte váš primární jazyk (pra
 Dole můžete zaškrtnout další jazyky, které chcete mít na Netflixu dostupné, zaškrtněte *Українська* (ukrajinština). Jazyků můžete vybrat víc, ale doporučujeme jich mít vybráno jen pár. Nakonec zvolte dole *Uložit*.
 
 ![netflix-3](https://user-images.githubusercontent.com/59498/160724613-e594da6f-8581-4a2f-a2f4-30150807f01e.png)
+
+Ve výběru dabingu a titulků byste nyní měli vidět ukrajinštinu.
+
+<img width="298" alt="image" src="https://user-images.githubusercontent.com/59498/160725899-a9169d80-1d17-4776-9257-36e943dcd490.png">
+
+## Jak nalézt filmy s ukrajinským dabingem a ukrajinskými titulky
+
+Zdaleka ne každý film na Netlixu obsahuje ukrajinštinu. Ukážeme vám dva způsoby, jak můžete takové filmy nalézt.
+
+
