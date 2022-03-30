@@ -70,7 +70,8 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 ### Pexeso 
 
 * [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
-* [Pexeso od Česká televize Déčko](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - ukrajinské pexeso s výslovností
+* [Pexeso od Česká televize Déčko](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - vytiskněte si ukrajinské pexeso s výslovností
+* [Online pexeso](https://orgpad.com/o/BUZTkd9rBK-oNSdQZQjzBF)
 
 ### Audio-pohádky
 
