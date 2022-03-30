@@ -25,12 +25,12 @@ Pokud vám tento postup z nějakých důvodů nefunguje, podívejte se na [Návo
 
 Zdaleka ne každý pořad na Netflixu obsahuje ukrajinštinu. Ukážeme vám dva způsoby, jak můžete takové filmy nalézt.
 
-### Nalezení pořadů s ukrajinštinou přes web Netlixu
+### Nalezení pořadů s ukrajinštinou přes web Netflixu
 
 - Když si zobrazíte ve webovém prohlížeči stránku [netflix.com/browse/audio/uk](https://www.netflix.com/browse/audio/uk), měli byste vidět seznam pořadů z ukrajinským dabingem
 - Když si zobrazíte ve webovém prohlížeči stránku [netflix.com/browse/subtitles/uk](https://www.netflix.com/browse/subtitles/uk), měli byste vidět seznam pořadů s ukrajinskými titulky
 
-### Nalezení pořadů s ukrajinštinou přes neoficální web
+### Nalezení pořadů s ukrajinštinou přes neoficiální web
 
 K hledání můžete použít katalog [unogs.com](https://unogs.com/) (Unofficial Netflix online Global Search). Ten funguje i když nemáte na Netflixu aktivní účet.
 
