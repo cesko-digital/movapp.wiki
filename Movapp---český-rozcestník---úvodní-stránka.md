@@ -95,3 +95,5 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 ### Aplikace pro spojování studentů
 
 * [Tandem.net](https://www.tandem.net/) - webová stránka i aplikace, má placený účet, ale vystačíte si s tarifem zdarma. Vytvoříte v ní váš profil, zadáte, jaké jazyky umíte (češtinu, případně váš druhý jazyk) a jaké jazyky se chcete učit (ukrajinštinu). Tandem vám v okolí vyhledá studenty, kteří mají jazyky nastavené naopak (umí ukrajinsky a chtějí se učit češtinu), propojíte se, přes aplikaci si můžete psát nebo volat. Říká se tomu _jazyková výměna_, vzájemně si pomáháte s tréninkem jazyka. Pamatujte, že na druhé straně není učitel, ale student jako vy.
+
+
