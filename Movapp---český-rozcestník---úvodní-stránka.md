@@ -77,6 +77,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 ### Audio-pohádky
 
 * [Pohádky](https://www.mujrozhlas.cz/pohadky) a [Казки](https://www.mujrozhlas.cz/kazki) Českého rozhlasu - pohádky dostupné v obou jazycích (stačí která česká se páruje se kterou ukrajinskou)
+* [Dětské audioknížky z 4read](https://4read.org/dytlit/) - vyberte knížku podle obálky a dejte (jedná se o celé namluvené knihy, některé jsou dost dlouhé, i 8 hodin)
 
 ### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut, PDF
