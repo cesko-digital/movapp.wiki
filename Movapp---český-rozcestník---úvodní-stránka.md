@@ -84,6 +84,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 ### Další materiály pro děti
 
 * [výukové materiály](https://www.ucitelnice.cz/blog/ukrajinske-materialy) - sady karet, skládačky (čísla, zvířata, abeceda, základní slova...)
+* [Nauč se ukrajinská slovíčka](https://decko.ceskatelevize.cz/video/e222254000810006) - video od ČT Déčko
 
 ## Další webové rozcestníky a portály
 
