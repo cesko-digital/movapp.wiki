@@ -78,7 +78,8 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Pohádky](https://www.mujrozhlas.cz/pohadky) a [Казки](https://www.mujrozhlas.cz/kazki) Českého rozhlasu - pohádky dostupné v obou jazycích (stačí která česká se páruje se kterou ukrajinskou)
 
 ### Pohádky ke čtení
-* [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
+* [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut, PDF
+* [Hroch Ben](https://obchod.portal.cz/knihy/plisty/moje_maminka_UA.pdf) - krátká pohádka, PDF
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 
 ### Další materiály pro děti
