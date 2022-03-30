@@ -20,8 +20,15 @@ Ve výběru dabingu a titulků byste nyní měli vidět ukrajinštinu.
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/59498/160725899-a9169d80-1d17-4776-9257-36e943dcd490.png">
 
-## Jak nalézt filmy s ukrajinským dabingem a ukrajinskými titulky
+## Jak nalézt pořady s ukrajinským dabingem a ukrajinskými titulky
 
-Zdaleka ne každý film na Netlixu obsahuje ukrajinštinu. Ukážeme vám dva způsoby, jak můžete takové filmy nalézt.
+Zdaleka ne každý pořad na Netflixu obsahuje ukrajinštinu. Ukážeme vám dva způsoby, jak můžete takové filmy nalézt.
+
+### Nalezení pořadů s ukrajinštinou přes web Netlixu
+
+- Když si zobrazíte ve webovém prohlížeči stránku [netflix.com/browse/audio/uk](https://www.netflix.com/browse/audio/uk), měli byste vidět seznam pořadů z ukrajinským dabingem
+- Když si zobrazíte ve webovém prohlížeči stránku [netflix.com/browse/subtitles/uk](https://www.netflix.com/browse/subtitles/uk), měli byste vidět seznam pořadů s ukrajinskými titulky
+
+
 
 
