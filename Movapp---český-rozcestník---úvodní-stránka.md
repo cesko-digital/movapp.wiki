@@ -35,6 +35,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 #### Procvičování abecedy
 * [Učíme se abecedu](https://ucimeseabecedu.cz/) - online hra pexeso pro výuku české a ukrajinské abecedy ([zdrojový kód aplikace](https://github.com/maxiorel/ucimeseabecedu))
+* [Video na ukrajinskou abecedu](https://www.youtube.com/watch?v=ksXIXj7CXwc)
 
 
 ## Učebnice a slovníky
