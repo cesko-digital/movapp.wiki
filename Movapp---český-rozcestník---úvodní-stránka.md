@@ -55,7 +55,6 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Další tištěné materiály
 
-* [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro dětský smíšený kolektiv
 * [Mapa Evropy v ukrajinštině](https://skolnimapy.cz/dlc/mapa-evropy-v-ukrajinstine-staty-a-uzemi/), naučte se názvy států ([PDF ke stažení](https://skolnimapy.cz/wp-content/uploads/Evropa_Pol_021M_A4_UAaCZ-1.pdf))
 * [Mapy Česka v ukrajinštině](https://skolnimapy.cz/dlc/cesko-v-ukrajinstine/) - [PDF administrativního dělení ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_Adm_002M_A4_UA_CZ-e3.pdf), [PDF reliéfu a povrch ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_FG_002M_A4_UA_CZ-e3.pdf)
 * [Ukrajinské učebnice](https://lib.imzo.gov.ua/yelektronn-vers-pdruchnikv/) - vyberte si ročník, předmět a stáhněte si učebnici v PDF
@@ -82,6 +81,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 ### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut, PDF
 * [Hroch Ben](https://obchod.portal.cz/knihy/plisty/moje_maminka_UA.pdf) - krátká pohádka, PDF
+* [Pohádky pro lepší den](https://www.sandradetem.cz/wp-content/uploads/2022/03/sandradetem.cz-Pohadky-pro-lepsi-den-Sandra-Drazilova-Zlamalova.pdf) - pět dvoujazyčných pohádek od [Sandry Zlámalové](https://www.sandradetem.cz/sandra-pomaha/)
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 
 ### Další materiály pro děti
@@ -92,6 +92,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Ve školce](https://obchod.portal.cz/knihy/plisty/ukrajina_ve_skolce.pdf) - komunikační karty do mateřských školek vytvořila [Kateřina Konvalinová](https://www.konvalinova.com/ke-stazeni/rezim-dne-v-ms-cesko-ukrajinsky/)
 * [Jarní Procházka](https://www.obchudekvendula.cz/fotky82432/ZDARMA/prochazka_jaro.pdf) - venkovní hra od [Venduly Hegerové](https://www.obchudekvendula.cz/UKRAJINA-c12_0_1.htm)
 * [Pracovní listy](https://obchod.portal.cz/knihy/plisty/ukrajina_pracovni_listy.pdf)
+* [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro dětský smíšený kolektiv
 
 
 ## Další webové rozcestníky a portály
