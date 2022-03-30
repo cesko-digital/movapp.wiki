@@ -56,6 +56,8 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 * [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro dětský smíšený kolektiv
 * [Mapa Evropy v ukrajinštině](https://skolnimapy.cz/dlc/mapa-evropy-v-ukrajinstine-staty-a-uzemi/), naučte se názvy států ([PDF ke stažení](https://skolnimapy.cz/wp-content/uploads/Evropa_Pol_021M_A4_UAaCZ-1.pdf))
+* [Mapy Česka v ukrajinštině](https://skolnimapy.cz/dlc/cesko-v-ukrajinstine/) - [PDF administrativního dělení ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_Adm_002M_A4_UA_CZ-e3.pdf), [PDF reliéfu a povrch ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_FG_002M_A4_UA_CZ-e3.pdf)
+* [Ukrajinské učebnice](https://lib.imzo.gov.ua/yelektronn-vers-pdruchnikv/) - vyberte si ročník, předmět a stáhněte si učebnici v PDF
 
 
 ## Elektronické knihy v Ukrajinštině
