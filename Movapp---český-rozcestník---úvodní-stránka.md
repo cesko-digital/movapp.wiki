@@ -81,6 +81,10 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 
+### Další materiály pro děti
+
+* [výukové materiály](https://www.ucitelnice.cz/blog/ukrajinske-materialy) - sady karet, skládačky (čísla, zvířata, abeceda, základní slova...)
+
 ## Další webové rozcestníky a portály
 
 * [Knihovny Ukrajině](https://ukrajina.knihovny.cz/) - obsahuje např. odkazy na pohádky v ukrajinštině jak psané, tak videa
