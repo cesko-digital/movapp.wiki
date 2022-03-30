@@ -12,6 +12,6 @@ Najděte řádek z názvem *Jazyk* a napravo klikněte na *Změnit*
 ![netflix-2](https://user-images.githubusercontent.com/59498/160724610-23857f78-d811-402f-94dd-7edd21ad996c.png)
 
 Zobrazí se vám nastavení jazyků. Nahoře vidíte váš primární jazyk (pravděpodobně češtinu, někdo možná angličtinu).
-Dole můžete zaškrtnout další jazyky, které chcete mít na Netflixu dostupné, zaškrtněte *українська* (ukrajinština). Jazyků můžete vybrat víc, ale doporučujeme jich mít vybráno jen pár. Nakonec zvolte dole *Uložit*.
+Dole můžete zaškrtnout další jazyky, které chcete mít na Netflixu dostupné, zaškrtněte *Українська* (ukrajinština). Jazyků můžete vybrat víc, ale doporučujeme jich mít vybráno jen pár. Nakonec zvolte dole *Uložit*.
 
 ![netflix-3](https://user-images.githubusercontent.com/59498/160724613-e594da6f-8581-4a2f-a2f4-30150807f01e.png)
