@@ -53,3 +53,10 @@ Po jeho nainstalování vám přibude při sledování pořadů Netflixu nové n
 
 ![netflix-language-reactor](https://user-images.githubusercontent.com/59498/160730699-367c69c7-9d14-41d6-889f-0ed5fd0d5b08.png)
 
+Kliknutím na ně můžete Language Reactor zapnout nebo vypnout. Když ho zapnete a kliknete na ozubené kolečko, objeví se dialog s nastavením. V něm můžete vybrat audio pořadu a dva jazyky titulků, které se při přehrávání zobrazí pod sebou.
+
+![netflix-language-reactor-2](https://user-images.githubusercontent.com/59498/160731037-0439a6ec-e4a5-4553-94f7-6d622e2d0f96.png)
+
+Language Reactor obsahuje mnohem víc nastavení a některé jeho pokročilé funkce jsou placené, ale to již přesahuje rozsah tohoto návodu.
+
+❤️ Užijte si sledování filmů s Netflixem. Насолоджуйтесь переглядом фільмів з Netflix. ❤️
