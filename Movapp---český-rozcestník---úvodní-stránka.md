@@ -70,7 +70,11 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
 * [Pexeso od Česká televize Déčko](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - ukrajinské pexeso s výslovností
 
-### Pohádky
+### Audio-pohádky
+
+* [Pohádky](https://www.mujrozhlas.cz/pohadky) a [Казки](https://www.mujrozhlas.cz/kazki) Českého rozhlasu - pohádky dostupné v obou jazycích (stačí která česká se páruje se kterou ukrajinskou)
+
+### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
 
 
