@@ -71,6 +71,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 * [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
 * [Pexeso od Česká televize Déčko](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - vytiskněte si ukrajinské pexeso s výslovností
+* [Pexeso Venduly Hegerové](https://obchod.portal.cz/knihy/ukrajina_pexeso.pdf) - jednoduché fráze v obou jazycích
 * [Online pexeso](https://orgpad.com/o/BUZTkd9rBK-oNSdQZQjzBF)
 
 ### Audio-pohádky
@@ -87,6 +88,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [výukové materiály](https://www.ucitelnice.cz/blog/ukrajinske-materialy) - sady karet, skládačky (čísla, zvířata, abeceda, základní slova...)
 * [Nauč se ukrajinská slovíčka](https://decko.ceskatelevize.cz/video/e222254000810006) - video od ČT Déčko
 * [Ve školce](https://obchod.portal.cz/knihy/plisty/ukrajina_ve_skolce.pdf) - komunikační karty do mateřských školek vytvořila [Kateřina Konvalinová](https://www.konvalinova.com/ke-stazeni/rezim-dne-v-ms-cesko-ukrajinsky/)
+* [Jarní Procházka](https://www.obchudekvendula.cz/fotky82432/ZDARMA/prochazka_jaro.pdf) - venkovní hra od [Venduly Hegerové](https://www.obchudekvendula.cz/UKRAJINA-c12_0_1.htm)
 
 ## Další webové rozcestníky a portály
 
