@@ -89,6 +89,8 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Nauč se ukrajinská slovíčka](https://decko.ceskatelevize.cz/video/e222254000810006) - video od ČT Déčko
 * [Ve školce](https://obchod.portal.cz/knihy/plisty/ukrajina_ve_skolce.pdf) - komunikační karty do mateřských školek vytvořila [Kateřina Konvalinová](https://www.konvalinova.com/ke-stazeni/rezim-dne-v-ms-cesko-ukrajinsky/)
 * [Jarní Procházka](https://www.obchudekvendula.cz/fotky82432/ZDARMA/prochazka_jaro.pdf) - venkovní hra od [Venduly Hegerové](https://www.obchudekvendula.cz/UKRAJINA-c12_0_1.htm)
+* [Pracovní listy](https://obchod.portal.cz/knihy/plisty/ukrajina_pracovni_listy.pdf)
+
 
 ## Další webové rozcestníky a portály
 
