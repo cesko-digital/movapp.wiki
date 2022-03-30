@@ -16,10 +16,11 @@ Dole můžete zaškrtnout další jazyky, které chcete mít na Netflixu dostupn
 
 ![netflix-3](https://user-images.githubusercontent.com/59498/160724613-e594da6f-8581-4a2f-a2f4-30150807f01e.png)
 
-Ve výběru dabingu a titulků byste nyní měli vidět ukrajinštinu.
-Pokud vám tento postup z nějakých důvodů nefunguje, podívejte se na [Návod od Netflixu](https://help.netflix.com/cs/node/13245).
+Ve výběru dabingu a titulků byste nyní měli vidět ukrajinštinu. Je možné, že bude vaší aplikaci Netflix nutné ukončit a znovu spustit, aby se nastavení projevilo.
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/59498/160725899-a9169d80-1d17-4776-9257-36e943dcd490.png">
+
+Pokud vám tento postup z nějakých důvodů nefunguje, podívejte se na [Návod od Netflixu](https://help.netflix.com/cs/node/13245).
 
 ## Jak nalézt pořady s ukrajinským dabingem a ukrajinskými titulky
 
@@ -32,8 +33,12 @@ Zdaleka ne každý pořad na Netflixu obsahuje ukrajinštinu. Ukážeme vám dva
 
 ### Nalezení pořadů s ukrajinštinou přes neoficiální web
 
-K hledání můžete použít katalog [unogs.com](https://unogs.com/) (Unofficial Netflix online Global Search). Ten funguje i když nemáte na Netflixu aktivní účet.
+K hledání můžete použít katalog [unogs.com](https://unogs.com/) (Unofficial Netflix online Global Search). Ten funguje, i když nemáte na Netflixu aktivní účet.
 
 * [Přehled pořadů s ukrajinskými titulky](https://unogs.com/search/?subtitle=Ukrainian)
 * [Přehled pořadů s ukrajinským dabingem](https://unogs.com/search/?audio=Ukrainian)
 * [Přehled pořadů s ukrajinským dabingem i s ukrajinskými titulky](https://unogs.com/search/?subtitle=Ukrainian&audio=Ukrainian)
+
+## Bonus tip: Jak sledovat Netflix s titulky v ukrajinštině i češtině
+
+Chcete se dívat na Netflix s vašimi ukrajinskými přáteli? Sledujete pořad v originálním anglickém znění a chtěli byste současně vidět titulky v ukrajinštině i češtině? Je to možné. 
