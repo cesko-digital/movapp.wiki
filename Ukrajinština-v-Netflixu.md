@@ -31,7 +31,7 @@ Zdaleka ne každý pořad na Netflixu obsahuje ukrajinštinu. Ukážeme vám dva
 
 ### Nalezení pořadů s ukrajinštinou přes neoficální web
 
-K hledání můžete použít katalog [unogs.com](https://unogs.com/)(Unofficial Netflix online Global Search). Ten funguje i když nemáte na Netflixu aktivní účet.
+K hledání můžete použít katalog [unogs.com](https://unogs.com/) (Unofficial Netflix online Global Search). Ten funguje i když nemáte na Netflixu aktivní účet.
 
 * [Přehled pořadů s ukrajinskými titulky](https://unogs.com/search/?country_andorunique=or&start_year=1900&end_year=2022&end_rating=10&genrelist=&subtitle=Ukrainian&audiosubtitle_andor=or&countrylist=21,23,26,29,33,36,307,45,39,327,331,334,265,337,336,269,267,357,378,65,67,390,392,268,400,402,408,412,447,348,270,73,34,425,432,436,46,78)
 * [Přehled pořadů s ukrajinským dabingem](https://unogs.com/search/?country_andorunique=or&start_year=1900&end_year=2022&end_rating=10&genrelist=&audio=Ukrainian&audiosubtitle_andor=or&countrylist=21,23,26,29,33,36,307,45,39,327,331,334,265,337,336,269,267,357,378,65,67,390,392,268,400,402,408,412,447,348,270,73,34,425,432,436,46,78)
