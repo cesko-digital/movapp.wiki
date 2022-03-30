@@ -17,6 +17,7 @@ Dole můžete zaškrtnout další jazyky, které chcete mít na Netflixu dostupn
 ![netflix-3](https://user-images.githubusercontent.com/59498/160724613-e594da6f-8581-4a2f-a2f4-30150807f01e.png)
 
 Ve výběru dabingu a titulků byste nyní měli vidět ukrajinštinu.
+Pokud vám tento postup z nějakých důvodů nefunguje, podívejte se na [Návod od Netflixu](https://help.netflix.com/cs/node/13245).
 
 <img width="298" alt="image" src="https://user-images.githubusercontent.com/59498/160725899-a9169d80-1d17-4776-9257-36e943dcd490.png">
 
