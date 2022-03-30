@@ -40,6 +40,9 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 ### Základní slovíčka
 * [Základní slovíčka do školy](https://wordwall.net/cs/resource/29783322/cz-ua-%c4%8desko-ukrajinsk%c3%bd-slovn%c3%adk-do-%c5%a1koly)
 
+### Gramatika
+* [Verbix](https://verbix.com/languages/ukrainian) - zadejte sloveso, aplikace vám ho vyčasuje
+
 ## Učebnice a slovníky
 
 ### Učebnice zdarma
