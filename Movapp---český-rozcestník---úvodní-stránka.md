@@ -51,7 +51,6 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Další tištěné materiály
 
-* [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
 * [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro dětský smíšený kolektiv
 
 
@@ -62,6 +61,11 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 
 ## Pro děti
+
+### Pexeso 
+
+* [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
+* [Pexeso od Česká televize Déčko](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - ukrajinské pexeso s výslovností
 
 ### Pohádky
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut v PDF
