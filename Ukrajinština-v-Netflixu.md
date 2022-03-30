@@ -42,3 +42,14 @@ K hledání můžete použít katalog [unogs.com](https://unogs.com/) (Unofficia
 ## Bonus tip: Jak sledovat Netflix s titulky v ukrajinštině i češtině
 
 Chcete se dívat na Netflix s vašimi ukrajinskými přáteli? Sledujete pořad v originálním anglickém znění a chtěli byste současně vidět titulky v ukrajinštině i češtině? Je to možné. 
+
+![image](https://user-images.githubusercontent.com/59498/160730043-76da717c-c0a6-498d-806e-36c96bf2eb47.png)
+
+Řešením je sledovat Netflix přes webový prohlížeč Chrome s nainstalovaným rozšířením [Language Reactor](https://www.languagereactor.com/)
+
+Language Reactor je dostupný zdarma a nainstalujete ho z [obchodu Chrome](https://chrome.google.com/webstore/detail/language-reactor/hoombieeljmmljlkjmnheibnpciblicm)
+
+Po jeho nainstalování vám přibude při sledování pořadů Netflixu nové nastavení dole na liště.
+
+![netflix-language-reactor](https://user-images.githubusercontent.com/59498/160730699-367c69c7-9d14-41d6-889f-0ed5fd0d5b08.png)
+
