@@ -1,4 +1,4 @@
-**Zdroje a návody pro učení ukrajinštiny**
+**Zdroje a návodyy pro učení ukrajinštiny**
 
 ## Online nástroje
 
