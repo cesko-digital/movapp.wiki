@@ -7,7 +7,7 @@
 * [slovenština](sk)
 * [ukrajinština k slovenštině](uk-sk)
 * [polština](pl)
-* [ukrajinština k polštině](uk-pl
+* [ukrajinština k polštině](uk-pl)
 
 ## Další stránky
 
