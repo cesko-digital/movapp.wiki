@@ -1,0 +1,1 @@
+# Polská kořenová wiki stránka
