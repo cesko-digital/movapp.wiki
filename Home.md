@@ -3,15 +3,11 @@
 ## Kořenové stránky pro jednotlivé jazyky
 
 * [čeština](cs)
-* ukrajinština k češtině
-* slovenština
-* ukrajinština k slovenštině
-* polština
-* ukrajinština k polštině
-
-* [Český rozcestník](Movapp---český-rozcestník---úvodní-stránka)
-* [Ukrajinský rozcestník](Movapp---ukrajinský-rozcestník---úvodní-stránka) (ten bude třeba překládat do ukrajinštiny)
-
+* [ukrajinština k češtině](uk-cs)
+* [slovenština](sk)
+* [ukrajinština k slovenštině](uk-sk)
+* [polština](pl)
+* [ukrajinština k polštině](uk-pl
 
 ## Další stránky
 
