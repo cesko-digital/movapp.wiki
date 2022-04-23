@@ -2,7 +2,7 @@
 
 ## Kořenové stránky pro jednotlivé jazyky
 
-* čeština
+* [čeština](cs)
 * ukrajinština k češtině
 * slovenština
 * ukrajinština k slovenštině
