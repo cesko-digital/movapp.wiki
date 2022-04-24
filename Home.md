@@ -11,4 +11,4 @@
 
 ## Další stránky
 
-* [Testovací stránka](Testovací-stránka) - test různých druhů formátování
+* [Testovací stránka](testovaci-stranka) - test různých druhů formátování
