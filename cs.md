@@ -119,7 +119,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 * [Easy Ukrainian](https://www.youtube.com/playlist?list=PLA5UIoabheFOyyhFDdsuLUqizG6juvHls) - sada učebních video rozhovorů s Ukrajinci - TODO napsat návod, jak nejlépe používat
 
-* [Netflix](https://www.netflix.com/) - od března můžete sledovat Netflix v ukrajinštině, přečtěte si návod [Ukrajinština v Netflixu](Ukrajinština-v-Netflixu)
+* [Netflix](https://www.netflix.com/) - od března můžete sledovat Netflix v ukrajinštině, přečtěte si návod [Ukrajinština v Netflixu](ukrajinstina-v-netflixu)
 
 
 ## Skupiny studentů ukrajinštiny
