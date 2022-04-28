@@ -1,6 +1,8 @@
-TODO. Doplnit obsah a přeložit ho do ukrajinštiny
+# Zdroje a návody pro učení ukrajinštiny
 
-_tady toho nemám zdaleka tolik jako pro českou sekci, ale nějakou sadu odkazů mám připravenou řada aplikací z české sekce jde použít i obráceným směrem_
+**TODO.** : Doplnit obsah a přeložit do ukrajinštiny
+_Dávám se rychle odkazů bude třeba je projít, zkontrolvoat a přeložit popisky_
+
 
 ## Online překladače
 
@@ -17,6 +19,11 @@ _tady toho nemám zdaleka tolik jako pro českou sekci, ale nějakou sadu odkaz�
 
 * [Přepis české abecedy do ukrajinské a naopak](https://ua-translit.cz/)
 
+## Aplikace použitelné k učení češtiny
 
-
+* [Duolingo](https://www.duolingo.com/enroll/cs/en/Learn-Czech) -  populární aplikace zdarma obsahuje kurz češtiny pro anglické mluvčí
+* [Mondly](https://cs.mondly.com/) - aplikace je placená, základní lekce je možné projít zdarma, lze se učit češtinu přímo z ukrajinštinu, neobsahuje gramatiku, pouze učení sady frází a dialogových situací - TODO jak udělat odkaz pro Ukrajince?
+* [OkyDoky](https://www.okydoky.app/ukrainian/czech/) - - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se čeština učí z ukrajinštiny
+* [Ba Ba Dum](https://babadum.com/play/?lang=14) - sada třech her k hádání českých slovíček, obsahuje obrovskou velkou slovní zásobu (1500 slov), není to klasické učení pro začátečníku, ale je to zábavná hra, která slova dokážete odhadnout a přiradit správně k obrázkům?
+* [50 languages](https://www.50languages.com/phrasebook/uk/cs/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde češtinu můžete učit i z ukrajinštiny, všechny audionahrávky si můžete stáhnout sada [ukrajinsko-českých nahrávek](https://www.linguafree.com/book2/UK/UKCS/UKCS-all.zip) (tou začněte), sada pouze [českých nahrávek](https://www.50languages.com/_1language/CSCS.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
 
