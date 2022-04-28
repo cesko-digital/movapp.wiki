@@ -26,4 +26,5 @@ _Dávám se rychle odkazů bude třeba je projít, zkontrolvoat a přeložit pop
 * [OkyDoky](https://www.okydoky.app/ukrainian/czech/) - - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se čeština učí z ukrajinštiny
 * [Ba Ba Dum](https://babadum.com/play/?lang=14) - sada třech her k hádání českých slovíček, obsahuje obrovskou velkou slovní zásobu (1500 slov), není to klasické učení pro začátečníku, ale je to zábavná hra, která slova dokážete odhadnout a přiradit správně k obrázkům?
 * [50 languages](https://www.50languages.com/phrasebook/uk/cs/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde češtinu můžete učit i z ukrajinštiny, všechny audionahrávky si můžete stáhnout sada [ukrajinsko-českých nahrávek](https://www.linguafree.com/book2/UK/UKCS/UKCS-all.zip) (tou začněte), sada pouze [českých nahrávek](https://www.50languages.com/_1language/CSCS.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
+* [Bdzholka / Бджолка](https://www.bdzholka.com.ua/) - kurz češtiny zdarma pro Ukrajince TODO ověřit a doplnit, co přesně to umí
 
