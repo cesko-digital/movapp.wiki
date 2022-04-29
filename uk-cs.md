@@ -1,4 +1,4 @@
-# Zdroje a návody pro učení ukrajinštiny
+# Ресурси та навчальні посібники для вивчення української мови
 
 **TODO.** : Doplnit obsah a přeložit do ukrajinštiny
 _Dávám se rychle odkazů bude třeba je projít, zkontrolvoat a přeložit popisky_
