@@ -4,27 +4,27 @@
 _Dávám se rychle odkazů bude třeba je projít, zkontrolvoat a přeložit popisky_
 
 
-## Online překladače
+## Онлайн-перекладачі
 
-* [Online překladač Lindat](https://lindat.cz/translation/)
-* [Online překladač Lingea](https://prekladac.lingea.cz/)
-* [Online překladač Google Translator](https://translate.google.com/?sl=cs&tl=uk&op=translate)
+* [Онлайн-перекладач Lindat](https://lindat.cz/translation/)
+* [Онлайн-перекладачі Lingea](https://prekladac.lingea.cz/)
+* [Онлайн-перекладачі Google Translator](https://translate.google.com/?sl=cs&tl=uk&op=translate)
 
-## Online slovníky
+## Онлайн-словники
 
-* [Lingea česko-ukrajinský slovník](https://www.dict.com/%D1%87%D0%B5%D1%81%D1%8C%D0%BA%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B8)
-* [Další slovníky od Lingea pro ukrajinštinu](https://www.dict.com/ua)
+* [Lingea чесько-український словник](https://www.dict.com/%D1%87%D0%B5%D1%81%D1%8C%D0%BA%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B8)
+* [Інші словники від Lingea для української мови](https://www.dict.com/ua)
 
-## Přepis abecedy (transliterace)
+## Транскрипція алфавіту (транслітерація)
 
-* [Přepis české abecedy do ukrajinské a naopak](https://ua-translit.cz/)
+* [Транскрипція чеського алфавіту до українського та в зворотньому напрямку ](https://ua-translit.cz/)
 
-## Aplikace použitelné k učení češtiny
+## Програми для вивчення чеської мови
 
-* [Duolingo](https://www.duolingo.com/enroll/cs/en/Learn-Czech) -  populární aplikace zdarma obsahuje kurz češtiny pro anglické mluvčí
-* [Mondly](https://cs.mondly.com/) - aplikace je placená, základní lekce je možné projít zdarma, lze se učit češtinu přímo z ukrajinštinu, neobsahuje gramatiku, pouze učení sady frází a dialogových situací - TODO jak udělat odkaz pro Ukrajince?
-* [OkyDoky](https://www.okydoky.app/ukrainian/czech/) - - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se čeština učí z ukrajinštiny
-* [Ba Ba Dum](https://babadum.com/play/?lang=14) - sada třech her k hádání českých slovíček, obsahuje obrovskou velkou slovní zásobu (1500 slov), není to klasické učení pro začátečníku, ale je to zábavná hra, která slova dokážete odhadnout a přiradit správně k obrázkům?
-* [50 languages](https://www.50languages.com/phrasebook/uk/cs/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde češtinu můžete učit i z ukrajinštiny, všechny audionahrávky si můžete stáhnout sada [ukrajinsko-českých nahrávek](https://www.linguafree.com/book2/UK/UKCS/UKCS-all.zip) (tou začněte), sada pouze [českých nahrávek](https://www.50languages.com/_1language/CSCS.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
-* [Bdzholka / Бджолка](https://www.bdzholka.com.ua/) - kurz češtiny zdarma pro Ukrajince TODO ověřit a doplnit, co přesně to umí
-
+* [Duolingo](https://www.duolingo.com/enroll/cs/en/Learn-Czech) - популярна безкоштовна програма містить курс чеської мови для англомовних
+* [Mondly](https://cs.mondly.com/) - програма платна, базові уроки можна пройти безкоштовно, можна вчити чеську безпосередньо на українській, не містить граматики, лише вивчення набору фраз і діалогових ситуацій - TODO jak udělat odkaz pro Ukrajince?
+* [OkyDoky](https://www.okydoky.app/ukrainian/czech/) - програма платна, але кілька вступних розділів безкоштовні, перевагою програми є навчання чеської мови безпосередньо на українській
+* [Ba Ba Dum](https://babadum.com/play/?lang=14) - набір із трьох ігор для відгадування чеських слів, він містить величезний великий словниковий запас (1500 слів), це не класичне навчання для новачка, але це весела гра; які слова ви зможете вгадати і правильно співвіднести із картинками?
+* [50 languages](https://www.50languages.com/phrasebook/uk/cs/) - сайт та додаток, містить аудіозаписи 2000 основних фраз і кількох вправ для їх виконання, перевагою програми є навчання чеської мови у т.ч. на українській, усі аудіозаписи ви можете завантажити набором [українсько-чеські записи]
+(https://www.linguafree.com/book2/UK/UKCS/UKCS-all.zip) (почніть з них), набір тільки [чеські записи] https://www.50languages.com/_1language/CSCS.ZIP) (коли ви трохи навчитеся та досягнете певного прогресу, цей другий набір стане вам в нагоді)
+* [Bdzholka / Бджолка](https://www.bdzholka.com.ua/) - безкоштовний курс чеської мови для українців TODO ověřit a doplnit, co přesně to umí
