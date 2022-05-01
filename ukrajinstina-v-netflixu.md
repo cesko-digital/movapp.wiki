@@ -62,3 +62,4 @@ Kliknutím na ně můžete Language Reactor zapnout nebo vypnout. Když ho zapne
 Language Reactor obsahuje mnohem víc nastavení a některé jeho pokročilé funkce jsou placené, ale to již přesahuje rozsah tohoto návodu.
 
 ❤️ Užijte si sledování filmů s Netflixem. Насолоджуйтесь переглядом фільмів з Netflix. ❤️
+Ahoj.
