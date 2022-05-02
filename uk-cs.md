@@ -30,11 +30,14 @@
 набір тільки [чеські записи](https://www.50languages.com/_1language/CSCS.ZIP) (коли ви трохи повчитеся та досягнете певного прогресу, цей другий набір стане вам в нагоді)
 * [Bdzholka / Бджолка](https://www.bdzholka.com.ua/) - платна програма (7 днів безкоштовний період), у т.ч. із навчання чеської мови на українській мові. Ідеально підходить для дітей 1-3 класу навчання молодшої школи а також для дорослих "з нуля", містить більше 100 вправ із вивчення чеської мови (звуки, букви, склади, слова, будування фраз та розповіді, розуміння тексту, чеські звичаї тощо) у ігровій формі, із можливістю будування індивідуальної програми.
 
+## Videa
+
+* [Відеокурс чеської для українців](https://www.seduo.cz/%D0%B4%D0%BB%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2) - krátké videolekce zdarma na Seduo
+* [Серія з десяти відео РОЗМОВНА ЧЕСЬКА ДЛЯ УКРАЇНЦІВ – ПОЧАТКІВЦІВ](https://www.kr-kralovehradecky.cz/cz/kraj-volene-organy/sieriia-z-diesiati-vidieo-rozmovna-chieska-dlia-ukrayintsiv-_-pochatkivtsiv---cestina-pro-ukrajince-337669/) - karlovarský kraj vydal desetiminutové lekce češtiny zdarma
+
 ## Další služby pro Ukrajince
 
 * [Телефонна лінія для українців](https://volaniproukrajince.cz/index.php/volani-pro-ukrajince/) - Скористатися послугою можна або безпосередньо з цього сайту, або зателефонувавши за номером. Якщо вам потрібно негайно спілкуватися на місці, використовуйте опцію інтерпретації «Лицем до лиця».
-
-
 
 
 ## Kurzy češtiny
@@ -42,6 +45,9 @@
 * [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/)
 
 
+## Pro děti
+
+* [Videokurz češtiny pro děti](https://www.radimosmera.cz/kurz-pro-deti/) - kurz s loutkami pro děti 5-8 let
 
 
 
