@@ -30,10 +30,32 @@
 набір тільки [чеські записи](https://www.50languages.com/_1language/CSCS.ZIP) (коли ви трохи повчитеся та досягнете певного прогресу, цей другий набір стане вам в нагоді)
 * [Bdzholka / Бджолка](https://www.bdzholka.com.ua/) - платна програма (7 днів безкоштовний період), у т.ч. із навчання чеської мови на українській мові. Ідеально підходить для дітей 1-3 класу навчання молодшої школи а також для дорослих "з нуля", містить більше 100 вправ із вивчення чеської мови (звуки, букви, склади, слова, будування фраз та розповіді, розуміння тексту, чеські звичаї тощо) у ігровій формі, із можливістю будування індивідуальної програми.
 
+## Další služby pro Ukrajince
+
+* [Телефонна лінія для українців](https://volaniproukrajince.cz/index.php/volani-pro-ukrajince/) - Скористатися послугою можна або безпосередньо з цього сайту, або зателефонувавши за номером. Якщо вам потрібно негайно спілкуватися на місці, використовуйте опцію інтерпретації «Лицем до лиця».
+
+
+
+
 ## Kurzy češtiny
-* [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - 
+* [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - TODO sem dopsat stručný popis
+* [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/)
+
+
+
 
 
 ## Učení jiných jazyků než čeština pro Ukrajince
 
+### Aplikace
+
 * [Babbel](https://ua.babbel.com/) - s aplikací Babbel se můžete učit anglicky, německy a polsky. Pro Ukrajince je aplikace zdarma, pro ostatní je placená.
+
+
+### Návody, materiály
+
+* [Ukrajinsko-polský slovník](https://en.calameo.com/klett/read/0006171665db8c598a744) - PDF zdarma ke stažení
+* [Polsko-ukrajinský slovník](https://en.calameo.com/klett/read/00061716639bbb8ab9347) - PDF zdarma ke stažení
+
+
+
