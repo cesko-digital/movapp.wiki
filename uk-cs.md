@@ -34,6 +34,20 @@
 * [Відеокурс чеської для українців](https://www.seduo.cz/%D0%B4%D0%BB%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2) - krátké videolekce zdarma na Seduo
 * [Серія з десяти відео РОЗМОВНА ЧЕСЬКА ДЛЯ УКРАЇНЦІВ – ПОЧАТКІВЦІВ](https://www.kr-kralovehradecky.cz/cz/kraj-volene-organy/sieriia-z-diesiati-vidieo-rozmovna-chieska-dlia-ukrayintsiv-_-pochatkivtsiv---cestina-pro-ukrajince-337669/) - karlovarský kraj vydal desetiminutové lekce češtiny zdarma
 * [Аудіословник](https://www.mujrozhlas.cz/audioslovnik-audioslovnik) - základní namluvené věty od Českého Rozhlasu
+* [Super Easy Czech](https://www.youtube.com/playlist?list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8) - YouTube videa s titulky, učební rozhovory s Čechy na ulicích
+  - [Super Easy Czech 1 - Na Starém pražském městě](https://www.youtube.com/watch?v=AGrQfuplUTE&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=1)
+  - [Super Easy Czech 2 - Výlet Prahou ](https://www.youtube.com/watch?v=b7UPI7ILO9I&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=3)
+  - [Super Easy Czech 3 - Jak si objednat kávu ](https://www.youtube.com/watch?v=gXoLh2CCT6M&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=3)
+  - [Super Easy Czech 4 - 25 často používaných sloves](https://www.youtube.com/watch?v=1aOUb2A_2BM&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=4)
+  - [Super Easy Czech 5 - České vánoční tradice](https://www.youtube.com/watch?v=erPr6G10GaM&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=5)
+  - [Super Easy Czech 6 - 25 častých frází](https://www.youtube.com/watch?v=yUM3ADwvdVg&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=6)
+  - [Super Easy Czech 7 - nejsložitější zvuk češtiny "ř"](https://www.youtube.com/watch?v=8tLcE3ALVEQ&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=7)
+  - [Super Easy Czech 8 - jak popsat cestu](https://www.youtube.com/watch?v=_gMAcFfjliU&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=8)
+  - [Super Easy Czech 9 - Židovské město v Praze](https://www.youtube.com/watch?v=MvO82hP6Vrw&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=9)
+  - [Super Easy Czech 10 - O počasí](https://www.youtube.com/watch?v=oaF3FPv29y8&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=10)
+
+  - [Easy Czech 1 - Jak vypadá typický Čech](https://www.youtube.com/watch?v=S2WPEMN82XU)
+
 
 ## Další služby pro Ukrajince
 
