@@ -1,7 +1,6 @@
 # Ресурси та навчальні посібники для вивчення української мови
 
-**TODO.** : Doplnit obsah a přeložit do ukrajinštiny
-_Dávám se rychle odkazů bude třeba je projít, zkontrolvoat a přeložit popisky_
+**TODO** : ☝ Prosím upravit nadpis: **Zdroje a návody pro učení češtiny** (nikoliv ukrajinštiny)
 
 
 ## Онлайн-перекладачі
@@ -30,3 +29,11 @@ _Dávám se rychle odkazů bude třeba je projít, zkontrolvoat a přeložit pop
 [українсько-чеські записи](https://www.linguafree.com/book2/UK/UKCS/UKCS-all.zip) (почніть з них), 
 набір тільки [чеські записи](https://www.50languages.com/_1language/CSCS.ZIP) (коли ви трохи повчитеся та досягнете певного прогресу, цей другий набір стане вам в нагоді)
 * [Bdzholka / Бджолка](https://www.bdzholka.com.ua/) - платна програма (7 днів безкоштовний період), у т.ч. із навчання чеської мови на українській мові. Ідеально підходить для дітей 1-3 класу навчання молодшої школи а також для дорослих "з нуля", містить більше 100 вправ із вивчення чеської мови (звуки, букви, склади, слова, будування фраз та розповіді, розуміння тексту, чеські звичаї тощо) у ігровій формі, із можливістю будування індивідуальної програми.
+
+## Kurzy češtiny
+* [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - 
+
+
+## Učení jiných jazyků než čeština pro Ukrajince
+
+* [Babbel](https://ua.babbel.com/) - s aplikací Babbel se můžete učit anglicky, německy a polsky. Pro Ukrajince je aplikace zdarma, pro ostatní je placená.
