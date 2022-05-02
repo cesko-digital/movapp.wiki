@@ -34,7 +34,7 @@
 * [Відеокурс чеської для українців](https://www.seduo.cz/%D0%B4%D0%BB%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2) - krátké videolekce zdarma na Seduo
 * [Серія з десяти відео РОЗМОВНА ЧЕСЬКА ДЛЯ УКРАЇНЦІВ – ПОЧАТКІВЦІВ](https://www.kr-kralovehradecky.cz/cz/kraj-volene-organy/sieriia-z-diesiati-vidieo-rozmovna-chieska-dlia-ukrayintsiv-_-pochatkivtsiv---cestina-pro-ukrajince-337669/) - karlovarský kraj vydal desetiminutové lekce češtiny zdarma
 * [Аудіословник](https://www.mujrozhlas.cz/audioslovnik-audioslovnik) - základní namluvené věty od Českého Rozhlasu
-* [Super Easy Czech](https://www.youtube.com/playlist?list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8) - YouTube videa s titulky, učební rozhovory s Čechy na ulicích
+* [Super Easy Czech](https://www.youtube.com/playlist?list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8) - YouTube videa s titulky, pokročilejší učební rozhovory s Čechy na ulicích
   - [Super Easy Czech 1 - Na Starém pražském městě](https://www.youtube.com/watch?v=AGrQfuplUTE&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=1)
   - [Super Easy Czech 2 - Výlet Prahou ](https://www.youtube.com/watch?v=b7UPI7ILO9I&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=3)
   - [Super Easy Czech 3 - Jak si objednat kávu ](https://www.youtube.com/watch?v=gXoLh2CCT6M&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=3)
@@ -45,8 +45,14 @@
   - [Super Easy Czech 8 - jak popsat cestu](https://www.youtube.com/watch?v=_gMAcFfjliU&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=8)
   - [Super Easy Czech 9 - Židovské město v Praze](https://www.youtube.com/watch?v=MvO82hP6Vrw&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=9)
   - [Super Easy Czech 10 - O počasí](https://www.youtube.com/watch?v=oaF3FPv29y8&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=10)
-
-  - [Easy Czech 1 - Jak vypadá typický Čech](https://www.youtube.com/watch?v=S2WPEMN82XU)
+* [Easy Czech](https://www.youtube.com/playlist?list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo) - YouTube videa s titulky, další pokročilejší učební rozhovory s Čechy na ulicích
+  - [Easy Czech 1 - Jak vypadá typický Čech](https://www.youtube.com/watch?v=S2WPEMN82XU&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=9)
+  - [Easy Czech 2 - Co koupíte v Praze za 5 Euro](https://www.youtube.com/watch?v=kWwZtLgXRbI&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=7)
+  - [Easy Czech 3 - Co se vám líbí na létě](https://www.youtube.com/watch?v=8ilTj_pVrvQ&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=6)
+  - [Easy Czech 4 - Na jaké filmy se dívají Češi](https://www.youtube.com/watch?v=93ZXXZ_WQRw&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=6)
+  - [Easy Czech 5 - Jak Češi slaví Vánoce](https://www.youtube.com/watch?v=JbW6XFwpKE0&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=3)
+  - [Easy Czech 6 - Co Češi dělají, když mají špatnou náladu](https://www.youtube.com/watch?v=cf35KDxlvlo&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=3)
+  - [Easy Czech 7 - Jak se Češi oblékají](https://www.youtube.com/watch?v=3GKKafKy5Js&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=1)
 
 
 ## Další služby pro Ukrajince
