@@ -117,7 +117,8 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ## Videa, Filmy
 
-* [Easy Ukrainian](https://www.youtube.com/playlist?list=PLA5UIoabheFOyyhFDdsuLUqizG6juvHls) - sada učebních video rozhovorů s Ukrajinci - TODO napsat návod, jak nejlépe používat
+* [Easy Ukrainian - základní fráze](https://www.youtube.com/playlist?list=PLA5UIoabheFM9PtfR5z_icQN7DTxVT6Eg) - titulkovaná videa se základními větami
+* [Easy Ukrainian - na ulici](https://www.youtube.com/playlist?list=PLA5UIoabheFOyyhFDdsuLUqizG6juvHls) - sada učebních video rozhovorů s Ukrajinci na ulicích
 
 * [Netflix](https://www.netflix.com/) - od března můžete sledovat Netflix v ukrajinštině, přečtěte si návod [Ukrajinština v Netflixu](ukrajinstina-v-netflixu)
 
