@@ -12,7 +12,7 @@
 ## Онлайн-словники
 
 * [Lingea чесько-український словник](https://www.dict.com/%D1%87%D0%B5%D1%81%D1%8C%D0%BA%D0%BE-%D1%83%D0%BA%D1%80%D0%B0%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B8)
-* [Інші словники від Lingea для української мови](https://www.dict.com/ua)
+* [Інші словники від Lingea для української мови](https://www.dict.com/ua) 👈 upravit název na "Online slovník do 35 jazyků"
 
 ## Транскрипція алфавіту (транслітерація)
 
