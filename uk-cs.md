@@ -75,6 +75,10 @@
 * Dvoujazyčně namluvené pohádky od Českého Rozhlasu [česká verze](https://www.mujrozhlas.cz/pohadky) + [ukrajinská verze](https://www.mujrozhlas.cz/kazki)
 * [Pohádka Війна, що змінила Рондо](https://junior.rozhlas.cz/valka-ktera-zmenila-rondo-viyna-shcho-zminila-rondo-jan-cina-v-poeticke-8709045) - namluvená česky i ukrajinsky 
 
+### Hry
+
+* [Papírová hra se slovíčky](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf)
+
 
 
 ## Učení jiných jazyků než čeština pro Ukrajince
