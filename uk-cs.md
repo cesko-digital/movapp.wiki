@@ -86,6 +86,7 @@
 ### Aplikace
 
 * [Babbel](https://ua.babbel.com/) - s aplikací Babbel se můžete učit anglicky, německy a polsky. Pro Ukrajince je aplikace zdarma, pro ostatní je placená.
+* [Німецька з собою](https://learngerman.dw.com/uk/overview) - rozsáhlý kurz němčinu od začátečníků po pokročilé
 
 
 ### Návody, materiály
