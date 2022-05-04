@@ -1,4 +1,4 @@
-# Ресурси та навчальні посібники для вивчення української мови
+# Ресурси та навчальні посібники для вивчення чеської мови
 
 **TODO** : ☝ Prosím upravit nadpis: **Zdroje a návody pro učení češtiny** (nikoliv ukrajinštiny)
 
@@ -72,7 +72,7 @@
 * Двомовні казки від Чеського радіо [чеська версія](https://www.mujrozhlas.cz/pohadky) + [українська версія](https://www.mujrozhlas.cz/kazki)
 * [Казка Війна, що змінила Рондо](https://junior.rozhlas.cz/valka-ktera-zmenila-rondo-viyna-shcho-zminila-rondo-jan-cina-v-poeticke-8709045) - озвучено чеською та українською мовами
 
-### Hry
+### Ігри
 * [Папірова гра в слова](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf)
 
 ## Вивчення інших мов для українців, окрім чеської
