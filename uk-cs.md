@@ -1,8 +1,5 @@
 # Ресурси та навчальні посібники для вивчення чеської мови
 
-**TODO** : ☝ Prosím upravit nadpis: **Zdroje a návody pro učení češtiny** (nikoliv ukrajinštiny)
-
-
 ## Онлайн-перекладачі
 
 * [Онлайн-перекладач Lindat](https://lindat.cz/translation/)
