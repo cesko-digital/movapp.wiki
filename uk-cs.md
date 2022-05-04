@@ -63,11 +63,11 @@
 
 * [Телефонна лінія для українців](https://volaniproukrajince.cz/index.php/volani-pro-ukrajince/) - Скористатися послугою можна або безпосередньо з цього сайту, або зателефонувавши за номером. Якщо вам потрібно негайно поспілкуватися на місці, використовуйте опцію інтерпретації «Віч-на-віч».
 
-## Kurzy češtiny
+## Курси чеської мови
 * [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - TODO sem dopsat stručný popis
 * [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/)
 
-## Pro děti
+## Для дітей
 * [Відеокурс чеської мови для дітей](https://www.radimosmera.cz/kurz-pro-deti/) - курс з ляльками для дітей 5-8 років
 * Двомовні казки від Чеського радіо [чеська версія](https://www.mujrozhlas.cz/pohadky) + [українська версія](https://www.mujrozhlas.cz/kazki)
 * [Казка Війна, що змінила Рондо](https://junior.rozhlas.cz/valka-ktera-zmenila-rondo-viyna-shcho-zminila-rondo-jan-cina-v-poeticke-8709045) - озвучено чеською та українською мовами
