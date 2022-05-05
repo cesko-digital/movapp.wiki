@@ -61,7 +61,7 @@
 * [Телефонна лінія для українців](https://volaniproukrajince.cz/index.php/volani-pro-ukrajince/) - Скористатися послугою можна або безпосередньо з цього сайту, або зателефонувавши за номером. Якщо вам потрібно негайно поспілкуватися на місці, використовуйте опцію інтерпретації «Віч-на-віч».
 
 ## Курси чеської мови
-* [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - TODO sem dopsat stručný popis
+* [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - безкоштовні онлайн-курси чеської мови для громадян України.  Курси призначені для абсолютних початківців з можливістю подальшого продовження навчання.
 * [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/)
 
 ## Для дітей
