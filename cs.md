@@ -22,16 +22,18 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Aplikace použitelné k učení ukrajinštiny
 
-* [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; krátký, obsahuje jen velmi základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze.
-* [Mondly](https://cs.mondly.com/) - aplikace je placené, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiky, pouze učení sady frází a dialogových situací
+* [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; je krátký, obsahuje jen základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze
+* [Mondly](https://cs.mondly.com/) - aplikace je placená, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiku, pouze učení sady frází a dialogových situací
 
 * [Unofficial Duolingo Stories](https://carex.uber.space/stories/index.html?lang=uk&lang_base=en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
 
 * [OkyDoky](https://www.okydoky.app/czech/ukrainian/) - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se ukrajinština učí z češtiny
 
-* [Ba Ba Dum](https://babadum.com/play/?lang=26) - sada třech her k hádání ukrajinských slovíček, obsahuje obrovskou velkou slovní zásobu (1500 slov), není to klasické učení pro začátečníku, ale je to zábavná hra, která slova dokážete odhadnout a přiradit správně k obrázkům?
+* [Ba Ba Dum](https://babadum.com/play/?lang=26) - sada třech her k hádání ukrajinských slovíček, obsahuje obrovskou velkou slovní zásobu (1500 slov), není to klasické učení pro začátečníky, ale je to zábavná hra; Která slova dokážete odhadnout a přiradit správně k obrázkům?
 
-* [50languages](https://www.50languages.com/phrasebook/cs/uk/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde ukrajinštinu můžete učit i z češtiny, všechny audionahrávky si můžete stáhnout [sada česko-ukrajinských nahrávek](https://www.invatalimbi.com/book2/CS/CSUK/CSUK-all.zip) (tou začněte), [sada pouze ukrajinských nahrávek](https://www.50languages.com/_1language/UKUK.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
+* [50languages](https://www.50languages.com/phrasebook/cs/uk/) - stránka a aplikace, obsahuje nahrávky 2000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde ukrajinštinu můžete učit i z češtiny, všechny audionahrávky si můžete stáhnout:
+  - [sada česko-ukrajinských nahrávek](https://www.invatalimbi.com/book2/CS/CSUK/CSUK-all.zip) (tou začněte),
+  - [sada pouze ukrajinských nahrávek](https://www.50languages.com/_1language/UKUK.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
 
 #### Procvičování abecedy
 * [Učíme se abecedu](https://ucimeseabecedu.cz/) - online hra pexeso pro výuku české a ukrajinské abecedy ([zdrojový kód aplikace](https://github.com/maxiorel/ucimeseabecedu))
