@@ -62,7 +62,7 @@
 
 ## Курси чеської мови
 * [Чеський центр Київ](https://kyiv.czechcentres.cz/uk/czech-language-courses?locale=uk) - безкоштовні онлайн-курси чеської мови для громадян України.  Курси призначені для абсолютних початківців з можливістю подальшого продовження навчання.
-* [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/)
+* [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/) - Факультет філософії Остравського Університету.
 
 ## Для дітей
 * [Відеокурс чеської мови для дітей](https://www.radimosmera.cz/kurz-pro-deti/) - курс з ляльками для дітей 5-8 років
