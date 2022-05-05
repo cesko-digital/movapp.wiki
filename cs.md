@@ -81,27 +81,27 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Pexeso Venduly Hegerové](https://obchod.portal.cz/knihy/ukrajina_pexeso.pdf) - jednoduché fráze v obou jazycích
 * [Online pexeso](https://orgpad.com/o/BUZTkd9rBK-oNSdQZQjzBF)
 
-### Audio-pohádky
+### Audiopohádky
 
-* [Pohádky](https://www.mujrozhlas.cz/pohadky) a [Казки](https://www.mujrozhlas.cz/kazki) Českého rozhlasu - pohádky dostupné v obou jazycích (stačí která česká se páruje se kterou ukrajinskou)
+* [Pohádky](https://www.mujrozhlas.cz/pohadky) a [Казки](https://www.mujrozhlas.cz/kazki) Českého rozhlasu - pohádky dostupné v obou jazycích
 * [Kazky](https://kazky.suspilne.media/list.php) - desítky krátkých audiopohádek v ukrajinštině
-* [Dětské audioknihy z 4read](https://4read.org/dytlit/) - vyberte knížku podle obálky a spusťte (bývají dlouhé, jednu hodinu nebo i 8 hodin)
+* [Dětské audioknihy z 4read](https://4read.org/dytlit/) - vyberte knížku podle obálky a spusťte (bývají dlouhé, jednu hodinu nebo i osm hodin)
 
 ### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut, PDF
 * [Hroch Ben](https://obchod.portal.cz/knihy/plisty/moje_maminka_UA.pdf) - krátká pohádka, PDF
-* [Pohádky pro lepší den](https://www.sandradetem.cz/wp-content/uploads/2022/03/sandradetem.cz-Pohadky-pro-lepsi-den-Sandra-Drazilova-Zlamalova.pdf) - pět dvoujazyčných pohádek od [Sandry Zlámalové](https://www.sandradetem.cz/sandra-pomaha/)
+* [Pohádky pro lepší den](https://www.sandradetem.cz/wp-content/uploads/2022/03/sandradetem.cz-Pohadky-pro-lepsi-den-Sandra-Drazilova-Zlamalova.pdf) - pět dvojjazyčných pohádek od [Sandry Zlámalové](https://www.sandradetem.cz/sandra-pomaha/)
 * [Ondřej Sekora: Knížka Ferdy Mravence, PDF v ukrajinštině](https://uloz.to/file/a78tUuObKnnj/ondrej-sekora-knizka-ferdy-mravence-ukrajinsky-pdf)
 
 ### Další materiály pro děti
 
-* [Ukrajinští kamarádi](https://www.zaedno.org/casopis/2022/kamaradi-1-2022) - dvoujazyčný časopis a audio pohádky v ukrajinštině
+* [Ukrajinští kamarádi](https://www.zaedno.org/casopis/2022/kamaradi-1-2022) - dvoujjazyčný časopis a audiopohádky v ukrajinštině
 * [výukové materiály](https://www.ucitelnice.cz/blog/ukrajinske-materialy) - sady karet, skládačky (čísla, zvířata, abeceda, základní slova...)
 * [Nauč se ukrajinská slovíčka](https://decko.ceskatelevize.cz/video/e222254000810006) - video od ČT Déčko
 * [Ve školce](https://obchod.portal.cz/knihy/plisty/ukrajina_ve_skolce.pdf) - komunikační karty do mateřských školek vytvořila [Kateřina Konvalinová](https://www.konvalinova.com/ke-stazeni/rezim-dne-v-ms-cesko-ukrajinsky/)
 * [Jarní Procházka](https://www.obchudekvendula.cz/fotky82432/ZDARMA/prochazka_jaro.pdf) - venkovní hra od [Venduly Hegerové](https://www.obchudekvendula.cz/UKRAJINA-c12_0_1.htm)
 * [Pracovní listy](https://obchod.portal.cz/knihy/plisty/ukrajina_pracovni_listy.pdf)
-* [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro dětský smíšený kolektiv
+* [Česko-ukrajinská stezka](https://uciteleucitelum.cz/material/nezarazene-k-predmetu/cesko-ukrajinska-stezka) - herní plakátky s českými a ukrajinskými frázemi pro smíšený dětský kolektiv
 
 
 ## Další webové rozcestníky a portály
@@ -115,7 +115,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 * [Audioslovník](https://www.mujrozhlas.cz/audioslovnik-audioslovnik) - pořad Českého rozhlasu se základním frázemi v češtině a ukrajinštině
 
-* [Новини для українців у Чехії](https://www.mujrozhlas.cz/novini-dlya-ukrainciv-u-chekhii) - pořad Českého rozhlasu pro Ukrajince pobývající v České republice, obsahuje sice rychlou a složitou ukrajinštinu, ale mluví o tématech, které dobře známe (v jednom díle například vysvětlují, jaké lístky na dopravy v ČR existují, kde se prodávají a kolik stojí, v dalším jak fungují naše školy apod.), pokud si navíc zpomalíte rychlost přehrávání (cca na 70-80%), brzy dokážete ledacos odchytnout, při pravidelnějším poslouchání se budou vaše schopnosti zlepšovat. Díly si lze [snadno stáhnout](https://cesky.radio.cz/node/8743871/o-poradu), u některých dílů najdete i textový přepis [ukázkový díl](https://www.mujrozhlas.cz/novini-dlya-ukrainciv-u-chekhii/praga-garne-misto-nam-tut-podobaetsya-yak-provesti-dozvillya-v), který si můžete snadno přeložit některým online překladačem.
+* [Новини для українців у Чехії](https://www.mujrozhlas.cz/novini-dlya-ukrainciv-u-chekhii) - pořad Českého rozhlasu pro Ukrajince pobývající v České republice, obsahuje sice rychlou a složitou ukrajinštinu, ale mluví o tématech, které dobře známe (v jednom díle například vysvětlují, jaké lístky na dopravy v ČR existují, kde se prodávají a kolik stojí, v dalším jak fungují naše školy apod.), pokud si navíc zpomalíte rychlost přehrávání (cca na 70-80 %), brzy dokážete ledacos odchytnout, při pravidelnějším poslouchání se budou vaše schopnosti zlepšovat. Díly si lze [snadno stáhnout](https://cesky.radio.cz/node/8743871/o-poradu), u některých dílů najdete i textový přepis [ukázkový díl](https://www.mujrozhlas.cz/novini-dlya-ukrainciv-u-chekhii/praga-garne-misto-nam-tut-podobaetsya-yak-provesti-dozvillya-v), který si můžete snadno přeložit některým online překladačem.
 
 ## Videa, Filmy
 
@@ -132,4 +132,4 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Aplikace pro spojování studentů
 
-* [Tandem.net](https://www.tandem.net/) - webová stránka i aplikace, má placený účet, ale vystačíte si s tarifem zdarma. Vytvoříte v ní váš profil, zadáte, jaké jazyky umíte (češtinu, případně váš druhý jazyk) a jaké jazyky se chcete učit (ukrajinštinu). Tandem vám v okolí vyhledá studenty, kteří mají jazyky nastavené naopak (umí ukrajinsky a chtějí se učit češtinu), propojíte se, přes aplikaci si můžete psát nebo volat. Říká se tomu _jazyková výměna_, vzájemně si pomáháte s tréninkem jazyka. Pamatujte, že na druhé straně není učitel, ale student jako vy..
+* [Tandem.net](https://www.tandem.net/) - webová stránka i aplikace, má placený účet, ale vystačíte si s tarifem zdarma. Vytvoříte v ní váš profil, zadáte, jaké jazyky umíte (češtinu, případně váš druhý jazyk) a jaké jazyky se chcete učit (ukrajinštinu). Tandem vám v okolí vyhledá studenty, kteří mají jazyky nastavené naopak (umí ukrajinsky a chtějí se učit češtinu), propojíte se, přes aplikaci si můžete psát nebo volat. Říká se tomu _jazyková výměna_, vzájemně si pomáháte s tréninkem jazyka. Pamatujte, že na druhé straně není učitel, ale student jako vy.
