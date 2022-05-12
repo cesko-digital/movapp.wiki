@@ -74,7 +74,7 @@
 * [Казка "Війна, що змінила Рондо"](https://junior.rozhlas.cz/valka-ktera-zmenila-rondo-viyna-shcho-zminila-rondo-jan-cina-v-poeticke-8709045) - озвучено чеською та українською мовами.
 
 ### Ігри
-* [Папірова гра в слова](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - кольорові картки для роздруку в форматі PDF
+* [Папірова гра в слова](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - кольорові картки для роздруку в форматі PDF.
 
 ## Вивчення інших мов для українців, окрім чеської
 
@@ -83,5 +83,5 @@
 * [Німецька з собою](https://learngerman.dw.com/uk/overview) - розширений курс німецької мови від початківців до тих, що продовжують навчання.
 
 ### Інструкції, матеріали
-* [Українсько-польський словник](https://en.calameo.com/klett/read/0006171665db8c598a744) - безкоштовне скачування PDF 
-* [Польсько-український словник](https://en.calameo.com/klett/read/00061716639bbb8ab9347) - безкоштовне скачування PDF 
+* [Українсько-польський словник](https://en.calameo.com/klett/read/0006171665db8c598a744) - безкоштовне скачування PDF. 
+* [Польсько-український словник](https://en.calameo.com/klett/read/00061716639bbb8ab9347) - безкоштовне скачування PDF. 
