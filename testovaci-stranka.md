@@ -29,3 +29,7 @@ Bloková citace
 * zobrazování obrázků
 * možná embeded Youtube videí (pokud je tu budeme mít)
 * možná tabulky (jednoduché)
+
+<div>HTML <b>kod</b></div>
+<audio src="https://github.com/met/tts-assets/blob/main/movapp/pause4.mp3?raw=true" controls></audio>
+<p>Text</p>
