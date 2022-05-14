@@ -31,5 +31,5 @@ Bloková citace
 * možná tabulky (jednoduché)...
 
 <div>HTML <b>kod</b></div>
-<audio src="https://github.com/met/tts-assets/blob/main/movapp/pause4.mp3?raw=true" controls></audio>
+<audio src="https://github.com/met/tts-assets/blob/main/movapp/pause4.mp3?raw=true" controls="controls"></audio>
 <p>Text</p>
