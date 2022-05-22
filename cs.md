@@ -127,8 +127,9 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ## Skupiny studentů ukrajinštiny
 
-* [Learning Ukrainian with Ukrainians](https://www.facebook.com/groups/232688010253640/) - skupina na Facebooku 2 000 členů
-* [Ukrainian Learners Group](https://www.facebook.com/groups/ukrainianlearners/) - skupina na Facebooku 4 000 členů
+* [Learning Ukrainian with Ukrainians](https://www.facebook.com/groups/232688010253640/) - skupina na Facebooku, 2 000 členů
+* [Ukrainian Learners Group](https://www.facebook.com/groups/ukrainianlearners/) - skupina na Facebooku, 4 000 členů
+* [Pokec čeština a ukrajinština](https://www.facebook.com/groups/pokec.cestina.ukrajinstina/) - skupina na Facebooku s mluvčími ukrajinštiny a češtiny, 4 500 členů
 
 ### Aplikace pro spojování studentů
 
