@@ -67,10 +67,14 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Ukrajinské učebnice](https://lib.imzo.gov.ua/yelektronn-vers-pdruchnikv/) - vyberte si ročník, předmět a stáhněte si učebnici v PDF
 
 
-## Elektronické knihy v Ukrajinštině
+## Elektronické knihy v ukrajinštině
 
 * [Světová literatura v ukrajinštině ke stažení](https://www.ukrlib.com.ua/world/)
 
+
+## Knihy v ukrajinštině
+
+* [Knihy v ukrajinštině dostupné v českých eshopech](https://knihy.heureka.cz/f:4627:43094734/)
 
 ## Pro děti
 
