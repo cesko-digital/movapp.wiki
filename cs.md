@@ -41,6 +41,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 #### Placené aplikace
 * [Písanka](https://naucme.cz/content/text/cz/?ceska_skola-ceska_pisanka) (naučte se psát ukrajinskou cyrilici) - pro [iOS](https://apps.apple.com/app/id1614547044) a [Android](https://play.google.com/store/apps/details?id=air.cz.pisanka)
+* Prvních 500 slov (aplikace pro děti se základními slovy v češtině, ukrajinštině a angličtině) - pro [iOS](https://apps.apple.com/app/id1616130960)
 
 ### Základní slovíčka
 * [Základní slovíčka do školy](https://wordwall.net/cs/resource/29783322/cz-ua-%c4%8desko-ukrajinsk%c3%bd-slovn%c3%adk-do-%c5%a1koly)
