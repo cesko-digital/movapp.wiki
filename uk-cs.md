@@ -38,7 +38,7 @@
 
 * [Čeština a ukrajinština](https://www.facebook.com/cestina.ukrajinstina) - матеріали для українців, які самостійно вивчають чеську мову.
 
-* [Pokec stránky Čeština a ukrajinština / чесько-українське базікання](https://www.facebook.com/groups/pokec.cestina.ukrajinstina/) - група, де можна знайти співрозмовника для взаємної допомоги у навчанні.
+* [Pokec stránky Čeština a ukrajinština / чесько-українське базікання](https://www.facebook.com/groups/pokec.cestina.ukrajinstina/) - група, де можна знайти співрозмовника (носія мови) для взаємної допомоги у навчанні.
 
 ## Аудіо, відео
 
