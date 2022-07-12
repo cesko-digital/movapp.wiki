@@ -95,6 +95,13 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Kazky](https://kazky.suspilne.media/list.php) - desítky krátkých audiopohádek v ukrajinštině
 * [Dětské audioknihy z 4read](https://4read.org/dytlit/) - vyberte knížku podle obálky a spusťte (bývají dlouhé, jednu hodinu nebo i osm hodin)
 
+### Videopohádky (pohádky s ukrajinským dabingem)
+
+* [Губка Боб - SpongeBob](https://www.stream.cz/spongebob)
+* [Щенячий патруль - Tlapková patrola](https://www.stream.cz/tlapkova-patrola)
+* [Панда Кунг-Фу - Kung Fu Panda](https://www.stream.cz/kung-fu-panda-legendy-o-mazactvi)
+* [Дора-мандрівниця - Dora průzkumnice](https://www.stream.cz/dora-pruzkumnice)
+
 ### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut, PDF
 * [Hroch Ben](https://obchod.portal.cz/knihy/plisty/moje_maminka_UA.pdf) - krátká pohádka, PDF
