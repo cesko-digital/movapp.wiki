@@ -101,6 +101,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Щенячий патруль - Tlapková patrola](https://www.stream.cz/tlapkova-patrola)
 * [Панда Кунг-Фу - Kung Fu Panda](https://www.stream.cz/kung-fu-panda-legendy-o-mazactvi)
 * [Дора-мандрівниця - Dora průzkumnice](https://www.stream.cz/dora-pruzkumnice)
+* [Všechny ukrajinské pohádky na Stream.cz](https://www.stream.cz/videa/pohadky-v-ukrajinstine)
 
 ### Pohádky ke čtení
 * [Eda a Dan](https://obchod.portal.cz/knihy/plisty/auta_vlaky_UA.pdf) - příběh dvou aut, PDF
