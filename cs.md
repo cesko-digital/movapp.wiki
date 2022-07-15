@@ -82,6 +82,10 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ## Pro děti
 
+### Omalovánky
+
+* [Ukrajinsko-české omalovánky](https://drive.google.com/file/d/1f1SvKlp3iXW4fQFs8T8bT7Jh14NUOPvr/view?usp=sharing) od skupiny českých ilustrátorek, volně šiřitelné pro nekomerční účely (pokud nás potkáte na nějaké akci, řekněte si o ně, rozdáváme je vytištěné)
+
 ### Pexeso 
 
 * [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
