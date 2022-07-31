@@ -1,4 +1,4 @@
-# Linki i materiały przydatne do nauki języka polskiego
+# Linki i materiały przydatne do nauki języka polskiego i ukraińskiego
 
 ## Platformy i portale edukacyjne online
 
