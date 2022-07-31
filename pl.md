@@ -1,16 +1,19 @@
-# Zdroje a návody pro učení ukrajinštiny
+# Linki i materiały przydatne do nauki języka polskiego
 
-## Online nástroje
+## Online platformy i portale edukacyjne
 
-### Online slovníky
+### Słowniki i rozmówki online
 
-* [Online ukrajinsko-český slovník - Lingea](https://slovniky.lingea.cz/ukrajinsko-cesky)
+* [Bezpłatnie rozmówki ukraińsko-polskie](https://pons.pl/aktualnosci/pobierz-bezplatnie-rozmowki-ukrainsko-polskie)
+* [Bezpłatnie rozmówki polsko-ukraińskie](https://pons.pl/aktualnosci/pobierz-rozmowki-polsko-ukrainskie)
+* [Słownik ukraińsko-polski LINGEA](https://slowniki.lingea.pl/ukrainsko-polski)
 
-### Online překladače
+### Tłumacze online
 
-* [Online překladač Lindat](https://lindat.cz/translation/)
-* [Online překladač Lingea](https://prekladac.lingea.cz/)
-* [Online překladač Google Translator](https://translate.google.com/?sl=uk&tl=cs&op=translate)
+* [Google tłumacz](https://translate.google.com/?hl=pl&sl=pl&tl=uk&op=translate)
+* [Online ukraińsko-polski tłumacz](https://www.webtran.pl/ukrainian/do-polski/)
+* [Translator.eu](https://www.translator.eu/polsko/ukrainski/tlumacz/)
+
 
 ### Přepis abecedy (transliterace)
 
