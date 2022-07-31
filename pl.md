@@ -1,6 +1,6 @@
 # Linki i materiały przydatne do nauki języka polskiego
 
-## Online platformy i portale edukacyjne
+## Platformy i portale edukacyjne online
 
 ### Słowniki i rozmówki online
 
@@ -15,9 +15,9 @@
 * [Translator.eu](https://www.translator.eu/polsko/ukrainski/tlumacz/)
 
 
-### Přepis abecedy (transliterace)
+### Transliteracja
 
-Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podobu textu zapsaného v abecedě, které nerozumíte (např. Ukrajinec, který nezná českou abecedu, neumí správně přečíst *Václavské náměstí*, postačí když mu k tomu připíšete *Вацлавске намнєсті*, což je transliterace do ukrajinské abecedy, a to už přečte)
+Transliteracja to metoda przepisywania (konwersji) tekstu zapisanego oryginalnie znakami jednego pisma z użyciem znaków innego pisma, oparta na zasadzie ścisłej odpowiedniości liter: (např. Ukrajinec, který nezná českou abecedu, neumí správně přečíst *Václavské náměstí*, postačí když mu k tomu připíšete *Вацлавске намнєсті*, což je transliterace do ukrajinské abecedy, a to už přečte)
 
 
 * [Přepis české abecedy do ukrajinské a naopak](https://ua-translit.cz/) ([zdrojový kód](https://github.com/vsistek/ua-translit-cz))
