@@ -14,16 +14,14 @@
 * [Online ukraińsko-polski tłumacz](https://www.webtran.pl/ukrainian/do-polski/)
 * [Translator.eu](https://www.translator.eu/polsko/ukrainski/tlumacz/)
 
-
 ### Transliteracja
 
-Transliteracja to metoda przepisywania (konwersji) tekstu zapisanego oryginalnie znakami jednego pisma z użyciem znaków innego pisma, oparta na zasadzie ścisłej odpowiedniości liter: (např. Ukrajinec, který nezná českou abecedu, neumí správně přečíst *Václavské náměstí*, postačí když mu k tomu připíšete *Вацлавске намнєсті*, což je transliterace do ukrajinské abecedy, a to už přečte)
+Transliteracja to metoda przepisywania (konwersji) tekstu zapisanego oryginalnie znakami jednego pisma z użyciem znaków innego pisma, oparta na zasadzie ścisłej odpowiedniości liter:
 
+* [Transliteracja z języka ukraińskiego na język polski](https://www.grafiati.com/pl/transliteration/)
+* [Transliteracja z języka polskiego na język ukraiński]()
 
-* [Přepis české abecedy do ukrajinské a naopak](https://ua-translit.cz/) ([zdrojový kód](https://github.com/vsistek/ua-translit-cz))
-
-
-### Aplikace použitelné k učení ukrajinštiny
+### Aplikacje przydatne do nauki języka polskiego i ukraińskiego
 
 * [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; je krátký, obsahuje jen základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze
 * [Mondly](https://cs.mondly.com/) - aplikace je placená, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiku, pouze učení sady frází a dialogových situací
