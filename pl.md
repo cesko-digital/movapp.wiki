@@ -23,8 +23,9 @@ Transliteracja to metoda przepisywania (konwersji) tekstu zapisanego oryginalnie
 
 ### Aplikacje przydatne do nauki języka polskiego i ukraińskiego
 
-* [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; je krátký, obsahuje jen základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze
-* [Mondly](https://cs.mondly.com/) - aplikace je placená, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiku, pouze učení sady frází a dialogových situací
+* [Duolingo](https://pl.duolingo.com/) - popularna bezpłatna aplikacja zawiera kurs języka ukraińskiego dla osób anglojęzycznych; kurz zawiera podstawowe słownictwo i bardzo przydatny kurs cyrylicy (bardzo przydatny, jeśli w ogóle go nie znasz)
+
+* [Mondly](https://pl.mondly.com/) - aplikacja płatna, darmowo można pobrać podstawową wersję, nie zawiera gramatyki, tylko naukę zwrotów i sytuacji dialogowych
 
 * [Unofficial Duolingo Stories](https://carex.uber.space/stories/index.html?lang=uk&lang_base=en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
 
