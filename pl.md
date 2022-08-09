@@ -1,4 +1,4 @@
-# Linki i materiały przydatne do nauki języka polskiego i ukraińskiego
+# Linki i materiały przydatne do nauki języka ukraińskiego
 
 ## Platformy i portale edukacyjne online
 
@@ -21,21 +21,17 @@ Transliteracja to metoda przepisywania (konwersji) tekstu zapisanego oryginalnie
 * [Transliteracja z języka ukraińskiego na język polski](https://www.grafiati.com/pl/transliteration/)
 * [Transliteracja z języka polskiego na język ukraiński]()
 
-### Aplikacje przydatne do nauki języka polskiego i ukraińskiego
+### Aplikacje przydatne do nauki języka ukraińskiego
 
 * [Duolingo](https://pl.duolingo.com/) - popularna bezpłatna aplikacja zawiera kurs języka ukraińskiego dla osób anglojęzycznych; kurz zawiera podstawowe słownictwo i bardzo przydatny kurs cyrylicy (bardzo przydatny, jeśli w ogóle go nie znasz)
 
 * [Mondly](https://pl.mondly.com/) - aplikacja płatna, darmowo można pobrać podstawową wersję, nie zawiera gramatyki, tylko naukę zwrotów i sytuacji dialogowych
 
-* [Unofficial Duolingo Stories](https://carex.uber.space/stories/index.html?lang=uk&lang_base=en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
+* [OkyDoky](https://www.okydoky.app/polish/ukrainian/) - aplikacja płatna, ale kilka sekcji wstępnych jest darmowych
 
-* [OkyDoky](https://www.okydoky.app/czech/ukrainian/) - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se ukrajinština učí z češtiny
+* [Ba Ba Dum](https://babadum.com/play/?lang=26&game=1) - zestaw gier w zgadywanie słów ukraińskich, zawiera duży zasób słów
 
-* [Ba Ba Dum](https://babadum.com/play/?lang=26) - sada třech her k hádání ukrajinských slovíček, obsahuje obrovskou velkou slovní zásobu (1500 slov), není to klasické učení pro začátečníky, ale je to zábavná hra; Která slova dokážete odhadnout a přiradit správně k obrázkům?
-
-* [50languages](https://www.50languages.com/phrasebook/cs/uk/) - stránka a aplikace, obsahuje nahrávky 2 000 základních frází a několik cvičení na jejich procvičování, výhodou je, že se zde ukrajinštinu můžete učit i z češtiny, všechny audionahrávky si můžete stáhnout:
-  - [sada česko-ukrajinských nahrávek](https://www.invatalimbi.com/book2/CS/CSUK/CSUK-all.zip) (tou začněte),
-  - [sada pouze ukrajinských nahrávek](https://www.50languages.com/_1language/UKUK.ZIP) (až trochu pokročíte, bude se vám hodit tahle druhá)
+* [50languages](https://www.50languages.com/phrasebook/pl/uk/) - strona internetowa i aplikacja, zawiera nagrania ponad 2000 podstawowych zwrotów i kilka ćwiczeń, zaletą jest t, można pobrać wszystkie nagrania audio
 
 #### Procvičování abecedy
 * [Učíme se abecedu](https://ucimeseabecedu.cz/) - online hra pexeso pro výuku české a ukrajinské abecedy ([zdrojový kód aplikace](https://github.com/maxiorel/ucimeseabecedu))
