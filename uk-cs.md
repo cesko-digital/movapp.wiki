@@ -65,7 +65,7 @@
   - [Easy Czech 6 - Що роблять чехи, коли у них поганий настрій](https://www.youtube.com/watch?v=cf35KDxlvlo&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=3)
   - [Easy Czech 7 - Як одягаються чехи](https://www.youtube.com/watch?v=3GKKafKy5Js&list=PLA5UIoabheFMsPZkOu4S0-eTBjJX8Hppo&index=1)
 
-* [Netflix](https://www.netflix.com/) - інструкція, як налаштувати українськи та чеськи субтитри при перегляді фільму [Українська мова на Netflix](ukr-subtitles-Netflix)
+* [Netflix](https://www.netflix.com/) - інструкція, як налаштувати українськи та чеськи субтитри при перегляді фільму [Українська мова на Netflix](ukr-subtitles-netflix)
 
 ## Інші послуги для українців
 
