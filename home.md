@@ -12,4 +12,5 @@
 ## Další stránky
 
 * [Příběh Movappu](pribeh)
+* [Vývoj titulní stránky](vyvoj-titulni-stranky)
 * [Testovací stránka](testovaci-stranka) - test různých druhů formátování
