@@ -16,3 +16,10 @@ S velikočním obsahem máme přes 800 položek slovníčku a téměř 30 obráz
 
 [![image](https://user-images.githubusercontent.com/59498/206874830-cce42c45-c51c-4ea3-8727-19f13a7d9ddd.png)](https://user-images.githubusercontent.com/59498/206874819-48699713-bced-43b6-83ed-561c01341b67.png)
 
+## Přidána wiki a Movapp pro iOS, květen 2022
+
+Slovníček už má přes 1100 položek.
+
+[![image](https://user-images.githubusercontent.com/59498/206875060-c4af3c14-eb99-4d62-8cb7-351b10ce6c83.png)](https://user-images.githubusercontent.com/59498/206875051-7e9c38b7-3293-4c4d-8aac-98b1dd32cda7.png)
+
+
