@@ -22,4 +22,8 @@ Slovníček už má přes 1100 položek.
 
 [![image](https://user-images.githubusercontent.com/59498/206875116-6565fb37-ddcc-41f7-9ddb-9afd277ca1dd.png)](https://user-images.githubusercontent.com/59498/206875112-efacf348-9aa1-49be-9399-46cca559a6de.png)
 
+## Den dětí, červen 2022
+
+[![image](https://user-images.githubusercontent.com/59498/206875263-7265fd30-2e31-4e84-b0a0-1e8b61451898.png)](https://user-images.githubusercontent.com/59498/206875251-dc3815e5-e84d-48e5-afe6-d2276e7da203.png)
+
 
