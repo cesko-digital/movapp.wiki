@@ -6,6 +6,8 @@ Ve čtvrtek 24. února 2022 začíná válka na Ukrajině a do České republiky
 
 Odpovědí [Martina Hassmana](https://www.linkedin.com/in/hassman/) na tuto situaci je sestavení týmu několika expertních dobrovolníků a dává tak vzniknout novému projektu pod vlajkou [Česko.Digital](https://cesko.digital/). Martin měl již za sebou praxi s dobrovolnickými IT projekty a jeho cílem bylo tentokrát vytvoření velmi jednoduché, intuitivní a přehledné jazykové webové aplikace, která pomůže odstranit jazykovou bariéru a vytvořit tak most mezi Ukrajinci a Čechy, a která bude dostupná všem a zdarma šiřitelná pod otevřenou licencí. A tak vznikla aplikace [Movapp](https://www.movapp.cz/).
 
+[![První verze webu Movapp, březen 2022](https://user-images.githubusercontent.com/59498/206835185-988b920a-3b3e-4a4c-a611-33a9635549c5.png)](https://user-images.githubusercontent.com/59498/206835162-18caebe4-6478-4dc7-97de-2744fbf8561c.png)
+
 První verze webu – slovník obsahující slovíčka a základní fráze rozdělené do sekcí dle témat – spatřila světlo světa již za tři dny. Autorkami základní sady slov a frází jsou [Tereza Javornická](https://www.linkedin.com/in/tereza-javornick%C3%A1-a38496238/) a Yevheniia Valova (EDUA Group). Během několika týdnů se pak tým rozrostl ze tří na 25 dobrovolníků a intenzivně pracoval (a stále pracuje) na zdokonalování a rozšiřování webu.
 
 [![Tým Movapp na jaře 2022](https://data.movapp.eu/images/team/small-team-photo.jpg)](https://data.movapp.eu/images/team/large-team-photo.jpg)
