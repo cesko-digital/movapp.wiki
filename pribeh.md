@@ -8,13 +8,13 @@ Odpovědí [Martina Hassmana](https://www.linkedin.com/in/hassman/) na tuto situ
 
 První verze webu – slovník obsahující slovíčka a základní fráze rozdělené do sekcí dle témat – spatřila světlo světa již za tři dny. Autorkami základní sady slov a frází jsou [Tereza Javornická](https://www.linkedin.com/in/tereza-javornick%C3%A1-a38496238/) a Yevheniia Valova (EDUA Group). Během několika týdnů se pak tým rozrostl ze tří na 25 dobrovolníků a intenzivně pracoval (a stále pracuje) na zdokonalování a rozšiřování webu.
 
-![Tým Movapp na jaře 2022](https://data.movapp.eu/images/team/small-team-photo.jpg)
+[![Tým Movapp na jaře 2022](https://data.movapp.eu/images/team/small-team-photo.jpg)](https://data.movapp.eu/images/team/large-team-photo.jpg)
 
 Tým Movapp však stál před další výzvou. Mnoho uprchlíků mělo a má totiž omezený přístup k internetu. Tak jsme začali pracovat také na vývoji mobilních aplikací, aby byl Movapp dostupný i bez internetového připojení. Absolvovali jsme tehdy hackathon v České Spořitelně a zhruba po necelých třech měsících jsme k webové aplikaci spustili Movapp také pro iOS a Android. Přidáním polské a slovenské verze webové aplikace se pak projekt rozšířil i za hranice.
 
 Movapp.cz obsahuje jak ukrajinskou, tak českou jazykovou verzi. V současné chvíli je aplikace rozdělena do tří sekcí: Slovníček, Pro děti a Ukrajinská abeceda. Slovíčka jsou rozčleněna dle témat - dle životních situací. Sekce pro děti obsahuje také české a ukrajinské pohádky, pexeso a omalovánky. Díky poslední sekci se mohou Češi snáze učit ukrajinskou cyrilici a Ukrajinci zase českou abecedu. Aplikace obsahuje také fonetický přepis i zvukové nahrávky pro správnou výslovnost. Neustále se snažíme hledat aktivity v dalších oblastech a propojovat je v silný celek.
 
-![Tým Movapp na podzim 2022](https://data.movapp.eu/images/team/small-team-photo-autumn.jpg)
+[![Tým Movapp na podzim 2022](https://data.movapp.eu/images/team/small-team-photo-autumn.jpg)](https://data.movapp.eu/images/team/large-team-photo-autumn.jpg)
 
 Od začátku pomáhá Movapp učitelům ve školách i ve školkách a také uprchlíkům s jejich první komunikací. Slovy autora projektu Martina Hassmana: „Dostáváme zprávy, jak Movapp pomáhá. Do jedné školky přišlo několik ukrajinských dětí a paní učitelku zachránilo, že si na mobilu stránku otevřela a mohla se s dětmi rychle sblížit. Další máme od Ukrajinců, kteří přišli nedávno do ČR, a od učitelů, kteří učí Ukrajince češtinu. Ti všichni nám pomáhají Movapp dále zlepšovat.“.
 
