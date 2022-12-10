@@ -38,12 +38,12 @@ Splnili jsme naše prvnotní cíle projektu a přes léto jsme se rozhodli nabra
 ## Youtube spoty, listopad 2022
 Po pauze Movapp opět pokračuje, promujeme naše Youtube videa ukazující typické false friends mezi češtinou a ukrajinštinou.
 
-[![image](https://user-images.githubusercontent.com/59498/206875917-72c699ac-5017-48c8-8e4c-ebee3732775f.png)]((https://user-images.githubusercontent.com/59498/206875911-4a8efbfc-8d86-4fe3-90b3-579790b7cad9.png))
+[![image](https://user-images.githubusercontent.com/59498/206875917-72c699ac-5017-48c8-8e4c-ebee3732775f.png)](https://user-images.githubusercontent.com/59498/206875911-4a8efbfc-8d86-4fe3-90b3-579790b7cad9.png)
 
 ## Vánoce, prosinec 2022
 Přidán vánoční obsah.
 
-[![image](https://user-images.githubusercontent.com/59498/206876208-0c15dace-c326-48ef-8831-f18581eaca60.png)]((https://user-images.githubusercontent.com/59498/206876204-762a188b-97ad-4122-8eb4-f4f09b97b19f.png))
+[![image](https://user-images.githubusercontent.com/59498/206876208-0c15dace-c326-48ef-8831-f18581eaca60.png)](https://user-images.githubusercontent.com/59498/206876204-762a188b-97ad-4122-8eb4-f4f09b97b19f.png)
 
 
 
