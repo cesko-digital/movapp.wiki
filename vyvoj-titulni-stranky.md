@@ -26,7 +26,11 @@ Slovník obsahuje 1200 položek, máme 40 obrázků. Přidáno 6 pohádek a pexe
 [![image](https://user-images.githubusercontent.com/59498/206875263-7265fd30-2e31-4e84-b0a0-1e8b61451898.png)](https://user-images.githubusercontent.com/59498/206875251-dc3815e5-e84d-48e5-afe6-d2276e7da203.png)
 
 ## Vyšel Movapp pro Android, červen 2022
-S vydáním mobilních aplikací pro obě hlavní mobilní plaformy a se slovníček s >1000 položkami jsme splnili naše prvnotní cíle projektu a přes léto jsme se rozhodli nabrat nové síly.
+Konečně máme mobilní aplikace pro obě hlavní mobilní plaformy, Movapp od teď můžou mít vždy při sobě i lidé bez mobilních tarifů.
 
 [![image](https://user-images.githubusercontent.com/59498/206875399-9b8decc1-3022-4aac-badb-4ec1411e41a5.png)](https://user-images.githubusercontent.com/59498/206875388-84880816-d648-4d4a-8bbd-f6643960e568.png)
 
+## Vyšla slovenská a polská verze Movappu, červenec 2022
+Splnili jsme naše prvnotní cíle projektu a přes léto jsme se rozhodli nabrat nové síly.
+
+[![image](https://user-images.githubusercontent.com/59498/206875754-f627f03b-985d-40a0-b3e6-2e9649ad540a.png)](https://user-images.githubusercontent.com/59498/206875750-506a07ff-2118-47b2-ac82-56dfdc3cea9c.png)
