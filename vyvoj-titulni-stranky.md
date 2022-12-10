@@ -1,0 +1,1 @@
+# Změny titulní stránky Movappu v průběhu času
