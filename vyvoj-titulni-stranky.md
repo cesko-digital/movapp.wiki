@@ -10,7 +10,7 @@ Movapp má přes 700 položek slovníčku a 20 obrázků.
 
 [![image](https://user-images.githubusercontent.com/59498/206874488-b70109e4-596a-4456-b1fa-d9df35d1f694.png)](https://user-images.githubusercontent.com/59498/206874479-aacb7ff7-5e21-455b-a846-725d08e6a158.png)
 
-## Velikonoce 2022
+## Velikonoce, duben 2022
 S velikočním obsahem máme přes 800 položek slovníčku a téměř 30 obrázků.
 
 [![image](https://user-images.githubusercontent.com/59498/206874830-cce42c45-c51c-4ea3-8727-19f13a7d9ddd.png)](https://user-images.githubusercontent.com/59498/206874819-48699713-bced-43b6-83ed-561c01341b67.png)
@@ -36,6 +36,14 @@ Splnili jsme naše prvnotní cíle projektu a přes léto jsme se rozhodli nabra
 [![image](https://user-images.githubusercontent.com/59498/206875754-f627f03b-985d-40a0-b3e6-2e9649ad540a.png)](https://user-images.githubusercontent.com/59498/206875750-506a07ff-2118-47b2-ac82-56dfdc3cea9c.png)
 
 ## Youtube spoty, listopad 2022
-Po pauze opět pokračujeme, primujeme Youtube videa ukazující typické false friends mezi češtinou a ukrajinštinou.
+Po pauze Movapp opět pokračuje, promujeme naše Youtube videa ukazující typické false friends mezi češtinou a ukrajinštinou.
 
 [![image](https://user-images.githubusercontent.com/59498/206875917-72c699ac-5017-48c8-8e4c-ebee3732775f.png)]((https://user-images.githubusercontent.com/59498/206875911-4a8efbfc-8d86-4fe3-90b3-579790b7cad9.png))
+
+## Vánoce, prosinec 2022
+Přidán vánoční obsah.
+
+[![image](https://user-images.githubusercontent.com/59498/206876208-0c15dace-c326-48ef-8831-f18581eaca60.png)]((https://user-images.githubusercontent.com/59498/206876204-762a188b-97ad-4122-8eb4-f4f09b97b19f.png))
+
+
+
