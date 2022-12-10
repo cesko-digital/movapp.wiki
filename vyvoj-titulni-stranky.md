@@ -31,6 +31,11 @@ Konečně máme mobilní aplikace pro obě hlavní mobilní plaformy, Movapp od 
 [![image](https://user-images.githubusercontent.com/59498/206875399-9b8decc1-3022-4aac-badb-4ec1411e41a5.png)](https://user-images.githubusercontent.com/59498/206875388-84880816-d648-4d4a-8bbd-f6643960e568.png)
 
 ## Vyšla slovenská a polská verze Movappu, červenec 2022
-Splnili jsme naše prvnotní cíle projektu a přes léto jsme se rozhodli nabrat nové síly.
+Splnili jsme naše prvnotní cíle projektu a přes léto jsme se rozhodli nabrat nové síly a pokračovat opět na podzim.
 
 [![image](https://user-images.githubusercontent.com/59498/206875754-f627f03b-985d-40a0-b3e6-2e9649ad540a.png)](https://user-images.githubusercontent.com/59498/206875750-506a07ff-2118-47b2-ac82-56dfdc3cea9c.png)
+
+## Youtube spoty, listopad 2022
+Po pauze opět pokračujeme, primujeme Youtube videa ukazující typické false friends mezi češtinou a ukrajinštinou.
+
+[![image](https://user-images.githubusercontent.com/59498/206875917-72c699ac-5017-48c8-8e4c-ebee3732775f.png)]((https://user-images.githubusercontent.com/59498/206875911-4a8efbfc-8d86-4fe3-90b3-579790b7cad9.png))
