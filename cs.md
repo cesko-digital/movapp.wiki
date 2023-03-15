@@ -66,7 +66,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Další tištěné materiály
 
-* [Mapa Evropy v ukrajinštině](https://skolnimapy.cz/dlc/mapa-evropy-v-ukrajinstine-staty-a-uzemi/), naučte se názvy států ([PDF ke stažení](https://skolnimapy.cz/wp-content/uploads/CC_Evropa_Pol_021M_A4_UAaCZ-e.pdf))
+* [Mapa Evropy v ukrajinštině](https://skolnimapy.cz/dlc/mapa-evropy-v-ukrajinstine/), naučte se názvy států ([PDF ke stažení](https://skolnimapy.cz/wp-content/uploads/CC_Evropa_Pol_021M_A4_UAaCZ-e.pdf))
 * [Mapy Česka v ukrajinštině](https://skolnimapy.cz/dlc/cesko-v-ukrajinstine/) - [PDF administrativního dělení ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_Adm_002M_A4_UA_CZ-e3.pdf), [PDF reliéfu a povrch ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_FG_002M_A4_UA_CZ-e3.pdf)
 * [Ukrajinské učebnice](https://lib.imzo.gov.ua/yelektronn-vers-pdruchnikv/) - vyberte si ročník, předmět a stáhněte si učebnici v PDF
 
