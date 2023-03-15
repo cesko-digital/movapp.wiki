@@ -25,7 +25,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; je krátký, obsahuje jen základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze
 * [Mondly](https://cs.mondly.com/) - aplikace je placená, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiku, pouze učení sady frází a dialogových situací
 
-* [Unofficial Duolingo Stories](https://www.duostories.org/) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
+* [Unofficial Duolingo Stories](https://www.duostories.org/uk-en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
 
 * [OkyDoky](https://www.okydoky.app/czech/ukrainian/) - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se ukrajinština učí z češtiny
 
