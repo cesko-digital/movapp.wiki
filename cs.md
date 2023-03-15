@@ -25,7 +25,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 * [Duolingo](https://www.duolingo.com/enroll/uk/en/Learn-Ukrainian) - populární aplikace zdarma obsahuje kurz ukrajinštiny pro anglické mluvčí; je krátký, obsahuje jen základní slovní zásobu, ale má povedený kurz cyrilice (velmi vhodné, pokud ji vůbec neznáte), pozor: instrukce ke gramatice nejsou viditelné z aplikace Duolingo, pouze z webové verze
 * [Mondly](https://cs.mondly.com/) - aplikace je placená, základní verze je možné projít zdarma, lze se učit ukrajinštinu přímo z češtiny, neobsahuje gramatiku, pouze učení sady frází a dialogových situací
 
-* [Unofficial Duolingo Stories](https://carex.uber.space/stories/index.html?lang=uk&lang_base=en) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
+* [Unofficial Duolingo Stories](https://www.duostories.org/) - 10 neoficiálních příběhů z Duolinga přeložených do ukrajinštiny
 
 * [OkyDoky](https://www.okydoky.app/czech/ukrainian/) - aplikace je placená, ale několik úvodních sekcí je zdarma, výhodou je, že se ukrajinština učí z češtiny
 
@@ -66,7 +66,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Další tištěné materiály
 
-* [Mapa Evropy v ukrajinštině](https://skolnimapy.cz/dlc/mapa-evropy-v-ukrajinstine-staty-a-uzemi/), naučte se názvy států ([PDF ke stažení](https://skolnimapy.cz/wp-content/uploads/Evropa_Pol_021M_A4_UAaCZ-1.pdf))
+* [Mapa Evropy v ukrajinštině](https://skolnimapy.cz/dlc/mapa-evropy-v-ukrajinstine-staty-a-uzemi/), naučte se názvy států ([PDF ke stažení](https://skolnimapy.cz/wp-content/uploads/CC_Evropa_Pol_021M_A4_UAaCZ-e.pdf))
 * [Mapy Česka v ukrajinštině](https://skolnimapy.cz/dlc/cesko-v-ukrajinstine/) - [PDF administrativního dělení ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_Adm_002M_A4_UA_CZ-e3.pdf), [PDF reliéfu a povrch ČR](https://skolnimapy.cz/wp-content/uploads/Cesko_FG_002M_A4_UA_CZ-e3.pdf)
 * [Ukrajinské učebnice](https://lib.imzo.gov.ua/yelektronn-vers-pdruchnikv/) - vyberte si ročník, předmět a stáhněte si učebnici v PDF
 
