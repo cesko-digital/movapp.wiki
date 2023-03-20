@@ -53,8 +53,6 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Učebnice zdarma
 
-* [1 000 ukrajinských slovíček](https://www.palmknihy.cz/ekniha/1000-ukrajinskych-slovicek-169450) - PDF za 1,-, lze použít k učení ukrajinštiny, ale (omezeně) i k učení češtiny
-* [Ukrajinsko-český / česko-ukrajinský kapesní slovník](https://www.palmknihy.cz/ekniha/ukrajinsko-cesky-cesko-ukrajinsky-kapesni-slovnik-152845) - PDF zdarma, cca 20 000 hesel
 * [Mluvnice současné ukrajinštiny](https://kramerius.lib.cas.cz/view/uuid:9401669b-92a9-4098-b977-4629c18a3424?page=uuid:cb9f9fb4-5873-4c61-808c-3edeff3cf893)
 
 ### V jiných jazycích
@@ -88,7 +86,7 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ### Pexeso 
 
-* [Pexeso od Reflexu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
+* [Pexeso od Respektu](https://www.respekt.cz/tydenik/2022/11/pexeso) - vytiskněte si česko-ukrajinské pexeso a učte se hrou
 * [Pexeso od Česká televize Déčko](https://decko.ceskatelevize.cz/cms/ukrajina/docs/ua_pexeso_tisk.pdf) - vytiskněte si ukrajinské pexeso s výslovností
 * [Pexeso Venduly Hegerové](https://obchod.portal.cz/knihy/ukrajina_pexeso.pdf) - jednoduché fráze v obou jazycích
 * [Online pexeso](https://orgpad.com/o/BUZTkd9rBK-oNSdQZQjzBF)
@@ -139,9 +137,9 @@ Transliterace vám text nepřeloží, ale umožní vám přečíst zvukovou podo
 
 ## Skupiny studentů ukrajinštiny
 
-* [Learning Ukrainian with Ukrainians](https://www.facebook.com/groups/232688010253640/) - skupina na Facebooku, 2 000 členů
-* [Ukrainian Learners Group](https://www.facebook.com/groups/ukrainianlearners/) - skupina na Facebooku, 4 000 členů
-* [Pokec čeština a ukrajinština](https://www.facebook.com/groups/pokec.cestina.ukrajinstina/) - skupina na Facebooku s mluvčími ukrajinštiny a češtiny, 4 500 členů
+* [Learning Ukrainian with Ukrainians](https://www.facebook.com/groups/232688010253640/) - skupina na Facebooku
+* [Ukrainian Learners Group](https://www.facebook.com/groups/ukrainianlearners/) - skupina na Facebooku
+* [Pokec čeština a ukrajinština](https://www.facebook.com/groups/pokec.cestina.ukrajinstina/) - skupina na Facebooku s mluvčími ukrajinštiny a češtiny
 
 ### Aplikace pro spojování studentů
 
