@@ -44,7 +44,6 @@
 
 * [Відеокурс чеської для українців](https://www.seduo.cz/%D0%B4%D0%BB%D1%8F-%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%86%D1%96%D0%B2) - відеокурс чеської для українців. Безкоштовні короткі відео-уроки на Seduo
 * [Відеокурс чеської для роботи]( https://www.cicops.cz/cz/kurzy/91-e-learning/562-cestina-do-prace) - відеокурс чеської мови для іноземців. Безкоштовні короткі навчальні відеоролики з робочого середовища.
-* [Відеокурс чеської для школи]( https://www.cicops.cz/cz/kurzy/91-e-learning/563-cestina-do-skoly) - відеокурс чеської мови для учнів з іншою рідною мовою. Безкоштовні навчальні відеоролики, завдання та вправи на 13 шкільних тем.
 * [Серія з десяти відео РОЗМОВНА ЧЕСЬКА ДЛЯ УКРАЇНЦІВ – ПОЧАТКІВЦІВ](https://www.kr-kralovehradecky.cz/cz/kraj-volene-organy/sieriia-z-diesiati-vidieo-rozmovna-chieska-dlia-ukrayintsiv-_-pochatkivtsiv---cestina-pro-ukrajince-337669/) - Карловарський край опублікував десятихвилинні уроки чеської мови безкоштовно
 * [Аудіословник](https://www.mujrozhlas.cz/audioslovnik-audioslovnik) - основні розмовні речення від Чеського Радіо
 * [Super Easy Czech](https://www.youtube.com/playlist?list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8) - відео YouTube з субтитрами, більш просунуті навчальні інтерв'ю з чехами на вулицях
@@ -79,6 +78,7 @@
 
 ## Для дітей
 * [Відеокурс чеської мови для дітей](https://www.radimosmera.cz/kurz-pro-deti/) - курс з ляльками для дітей 5-8 років.
+* [Відеокурс чеської для школи]( https://www.cicops.cz/cz/kurzy/91-e-learning/563-cestina-do-skoly) - відеокурс чеської мови для учнів з іншою рідною мовою. Безкоштовні навчальні відеоролики, завдання та вправи на 13 шкільних тем.
 * Двомовні казки від Чеського радіо [чеська версія](https://www.mujrozhlas.cz/pohadky) + [українська версія](https://www.mujrozhlas.cz/kazki)
 * [Казка "Війна, що змінила Рондо"](https://junior.rozhlas.cz/valka-ktera-zmenila-rondo-viyna-shcho-zminila-rondo-jan-cina-v-poeticke-8709045) - озвучено чеською та українською мовами.
 
