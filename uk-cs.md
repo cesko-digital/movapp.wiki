@@ -25,6 +25,8 @@
 
 * [Безкоштовні підручники з вивчення чеської мови для дітей Česky raz dva 2]( https://www.cicops.cz/cz/o-nas/103-materialy-ke-stazeni/knihovna/851-cesky-raz-dva-2) - підручник із чеської мови призначений для навчання дітей віком від 7 до 12 років із початковим рівнем знань чеської мови.
 
+* Безкоштовний підручник чеської мови ["Чеська для життя"]( https://www.glossa.cz/kurzy-pro-verejnost/czukr/vyukove-materialy/)
+
 ## Програми для вивчення чеської мови
 
 * [Duolingo](https://www.duolingo.com/enroll/cs/en/Learn-Czech) - популярна безкоштовна програма, містить курс чеської мови для англомовних.
