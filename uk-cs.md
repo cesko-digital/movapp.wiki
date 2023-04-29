@@ -27,6 +27,8 @@
 
 * Безкоштовний підручник чеської мови ["Чеська для життя"]( https://www.glossa.cz/kurzy-pro-verejnost/czukr/vyukove-materialy/)
 
+* [Навчальні матеріали для українських дітей]( https://www.ucitelnice.cz/blog/ukrajinske-materialy) - навчальні матеріали від чеських вчителів для українських дітей.
+
 ## Програми для вивчення чеської мови
 
 * [Duolingo](https://www.duolingo.com/enroll/cs/en/Learn-Czech) - популярна безкоштовна програма, містить курс чеської мови для англомовних.
