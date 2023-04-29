@@ -29,7 +29,7 @@
 * Безкоштовний підручник чеської мови ["Чеська для життя"]( https://www.glossa.cz/kurzy-pro-verejnost/czukr/vyukove-materialy/)
 
 * [Навчальні матеріали для українських дітей]( https://www.ucitelnice.cz/blog/ukrajinske-materialy) - навчальні матеріали від чеських вчителів для українських дітей.
-* [Онлайн-вправи та завдання] (http://www.czechonlinetutor.com/cz/ucte-se-cesky-online)  з відомих чеських підручників Czech Step by Step 2, Czech Express 1 та Czech Express 2.
+* [Онлайн-вправи та завдання](http://www.czechonlinetutor.com/cz/ucte-se-cesky-online)  з відомих чеських підручників Czech Step by Step 2, Czech Express 1 та Czech Express 2.
 
 ## Програми для вивчення чеської мови
 
@@ -59,7 +59,7 @@
 * [Відеокурс чеської для роботи]( https://www.cicops.cz/cz/kurzy/91-e-learning/562-cestina-do-prace) - відеокурс чеської мови для іноземців. Безкоштовні короткі навчальні відеоролики з робочого середовища.
 * [Серія з десяти відео РОЗМОВНА ЧЕСЬКА ДЛЯ УКРАЇНЦІВ – ПОЧАТКІВЦІВ](https://www.kr-kralovehradecky.cz/cz/kraj-volene-organy/sieriia-z-diesiati-vidieo-rozmovna-chieska-dlia-ukrayintsiv-_-pochatkivtsiv---cestina-pro-ukrajince-337669/) - Карловарський край опублікував десятихвилинні уроки чеської мови безкоштовно
 * [Аудіословник](https://www.mujrozhlas.cz/audioslovnik-audioslovnik) - основні розмовні речення від Чеського Радіо
-* [Youtube-канал Slow Czech ] (https://www.youtube.com/@slowczech) з практичними відео для вивчення чеської мови
+* [Youtube-канал Slow Czech ](https://www.youtube.com/@slowczech) з практичними відео для вивчення чеської мови
 * [Super Easy Czech](https://www.youtube.com/playlist?list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8) - відео YouTube з субтитрами, більш просунуті навчальні інтерв'ю з чехами на вулицях
   - [Super Easy Czech 1 - У Старому місті Праги](https://www.youtube.com/watch?v=AGrQfuplUTE&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=1)
   - [Super Easy Czech 2 - Подорож через Прагу](https://www.youtube.com/watch?v=b7UPI7ILO9I&list=PLA5UIoabheFM28r0gtp7iMjQBhmhIPQc8&index=3)
@@ -91,9 +91,9 @@
 * [Filozofická fakulta Ostravské univerzity](https://kcj.osu.cz/cestina-pro-ukrajince/) - Факультет філософії Остравського Університету.
 
 ## Для дітей
-* [Čeština s Mínou a Týnou] (https://edu.ceskatelevize.cz/porad/cestina-s-minou-a-tynou) розрахований на маленьких початківців. Діти в ігровій формі вивчатимуть слова та фрази, необхідні для повсякденного спілкування та повсякденних ситуацій. 
-* [Czech2] (https://www.cestina2.cz/) - це онлайн-інструмент для багатомовних дітей, які тільки починають вивчати чеську мову, їхніх батьків та вчителів. Додаток підходить для дітей віком від 5 років.
-* [Čeština levou zadní] (https://app.ceskylevouzadni.cz/) - серія з трьох частин матеріалів для викладання чеської мови як другої для молоді у віці 14-18 років.
+* [Čeština s Mínou a Týnou](https://edu.ceskatelevize.cz/porad/cestina-s-minou-a-tynou) розрахований на маленьких початківців. Діти в ігровій формі вивчатимуть слова та фрази, необхідні для повсякденного спілкування та повсякденних ситуацій. 
+* [Czech2](https://www.cestina2.cz/) - це онлайн-інструмент для багатомовних дітей, які тільки починають вивчати чеську мову, їхніх батьків та вчителів. Додаток підходить для дітей віком від 5 років.
+* [Čeština levou zadní](https://app.ceskylevouzadni.cz/) - серія з трьох частин матеріалів для викладання чеської мови як другої для молоді у віці 14-18 років.
 * [Відеокурс чеської мови для дітей](https://www.radimosmera.cz/kurz-pro-deti/) - курс з ляльками для дітей 5-8 років.
 * [Відеокурс чеської для школи]( https://www.cicops.cz/cz/kurzy/91-e-learning/563-cestina-do-skoly) - відеокурс чеської мови для учнів з іншою рідною мовою. Безкоштовні навчальні відеоролики, завдання та вправи на 13 шкільних тем.
 * Двомовні казки від Чеського радіо [чеська версія](https://www.mujrozhlas.cz/pohadky) + [українська версія](https://www.mujrozhlas.cz/kazki)
