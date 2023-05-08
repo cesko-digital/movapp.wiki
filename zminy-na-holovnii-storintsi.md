@@ -30,7 +30,7 @@ Movapp має понад 700 елементів у словнику та 20 ка
 
 [![image](https://user-images.githubusercontent.com/59498/206875399-9b8decc1-3022-4aac-badb-4ec1411e41a5.png)](https://user-images.githubusercontent.com/59498/206875388-84880816-d648-4d4a-8bbd-f6643960e568.png)
 
-## Випущено словацьку та польську версії Movapp, липень 2022 року. 
+## Випущено словацьку та польську версії Movapp, липень 2022 року 
 Ми досягли наших початкових цілей проекту і вирішили відновити сили влітку, щоб продовжити восени.
 
 [![image](https://user-images.githubusercontent.com/59498/206875754-f627f03b-985d-40a0-b3e6-2e9649ad540a.png)](https://user-images.githubusercontent.com/59498/206875750-506a07ff-2118-47b2-ac82-56dfdc3cea9c.png)
