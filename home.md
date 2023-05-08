@@ -11,6 +11,6 @@
 
 ## Další stránky
 
-* [Příběh Movappu](pribeh)
-* [Vývoj titulní stránky](vyvoj-titulni-stranky)
+* [Příběh Movappu](pribeh) / [ukrajinsky](istorija)
+* [Vývoj titulní stránky](vyvoj-titulni-stranky) / [ukrajinsky](zminy-na-holovnii-storintsi)
 * [Testovací stránka](testovaci-stranka) - test různých druhů formátování
