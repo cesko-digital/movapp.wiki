@@ -1,6 +1,6 @@
 # Zdroje a návody pro učení ukrajinštiny
 
-_Na této stránce najdete rozcestník na materiály k učení ukrajinštiny pro mluvčí českého jazyka. Pokud hledáte rozcestník k učení češtiny pro mluvčí ukrajinského jazyka, pak [přejděte na druhou stránku](/uk/wiki)._
+_Na této stránce najdete rozcestník na materiály k učení ukrajinštiny pro mluvčí českého jazyka. Pokud hledáte rozcestník k učení češtiny pro mluvčí ukrajinského jazyka, pak [přejděte na druhou stránku](https://www.movapp.cz/uk/wiki)._
 
 ## Online nástroje
 
