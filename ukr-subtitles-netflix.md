@@ -4,7 +4,7 @@
 
 ## Як налаштувати Netflix, щоб відображалася українська мова
 
-У браузері відкрийте сторінку [www.netflix.com/YourAccount](http://www.netflix.com/YourAccount). Внизу знайдіть розділ PROFILE & PARENTAL CONTROLS (чеською *Profil a rodičovský zámek*). Клікніть стрілку вправо, щоб розгорнути налаштування профілю.
+У браузері відкрийте сторінку [www.netflix.com/YourAccount](https://www.netflix.com/YourAccount). Внизу знайдіть розділ PROFILE & PARENTAL CONTROLS (чеською *Profil a rodičovský zámek*). Клікніть стрілку вправо, щоб розгорнути налаштування профілю.
 
 ![netflix-1](https://user-images.githubusercontent.com/59498/160724606-be54582e-e654-41ed-a609-ebca518a538d.png)
 
